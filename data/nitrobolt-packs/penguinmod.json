@@ -1033,6 +1033,19 @@
           "link": null
         }
       ]
+    },
+	{
+      "slug": "extensions/AndrewGaming587/agWASM",
+      "id": "agWASM",
+      "name": "WebAssembly",
+      "description": "A way to interface with Javascript's WebAssembly API from PenguinMod! Javascript V2 extension heavily recommended.",
+      "image": "images/AndrewGaming587/agWASM.svg",
+      "by": [
+        {
+          "name": "AndrewGaming587",
+          "link": null
+        }
+      ]
     }
   ]
 }
