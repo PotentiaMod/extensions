@@ -1,0 +1,74 @@
+{
+  "extensions": [
+    {
+      "slug": "https://cattymod.app/extensions/modals.js",
+      "id": "modals",
+      "name": "Modals",
+      "description": "Create Scratch 3 style popup windows, embeds, and interactive prompts.",
+      "image": "https://cattymod.app/extensions/modals.svg",
+      "by": [
+        "Noahscratch493"
+      ]
+    },
+    {
+      "slug": "https://cattymod.app/extensions/python.js",
+      "id": "python",
+      "name": "Python",
+      "description": "Run Python code and integrate Python scripts directly into your projects.",
+      "image": "https://cattymod.app/extensions/python.svg",
+      "by": [
+        "Noahscratch493"
+      ]
+    },
+    {
+      "slug": "https://cattymod.app/extensions/javascript.js",
+      "id": "javascript",
+      "name": "Javascript",
+      "description": "Run JavaScript commands and more inside of your project.",
+      "image": "https://cattymod.app/extensions/javascript.svg",
+      "by": [
+        "Noahscratch493"
+      ]
+    },
+    {
+      "slug": "https://cattymod.app/extensions/dangoai.js",
+      "id": "dangoai",
+      "name": "DangoAI",
+      "description": "Add AI Chatbots to your CattyMod Projects!",
+      "image": "https://cattymod.app/extensions/dangoai.svg",
+      "by": [
+        "Noahscratch493"
+      ]
+    },
+    {
+      "slug": "https://cattymod.app/extensions/stt.js",
+      "id": "stt",
+      "name": "Speech to Text",
+      "description": "Speak to your projects!",
+      "image": "https://cattymod.app/extensions/stt.png",
+      "by": [
+        "Noahscratch493"
+      ]
+    },
+    {
+      "slug": "https://cattymod.app/extensions/dangoaudio.js",
+      "id": "dangoaudio",
+      "name": "Audio Recorder",
+      "description": "Record your voice!",
+      "image": "https://cattymod.app/extensions/undefined",
+      "by": [
+        "Noahscratch493"
+      ]
+    },
+    {
+      "slug": "https://cattymod.app/extensions/captcha.js",
+      "id": "imnotarobot",
+      "name": "I'm Not a Robot",
+      "description": "Use Captcha tests, powered by hCaptcha!",
+      "image": "https://cattymod.app/extensions/captcha.svg",
+      "by": [
+        "Noahscratch493"
+      ]
+    }
+  ]
+}

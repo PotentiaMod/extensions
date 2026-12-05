@@ -1,0 +1,804 @@
+{
+  "extensions": [
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/TheShovel/shoveldebugger.js",
+      "id": "shoveldebugger",
+      "name": "Shovel Debugger",
+      "description": "Shovel's improved and feature rich debugger!",
+      "image": "https://extensions.penguinmod.com/images/TheShovel/thumbnail-shoveldebugger.avif",
+      "by": [
+        "TheShovel"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/Ikelene/serverStorageExtension.js",
+      "id": "serverStorageExtension",
+      "name": "Server Storage",
+      "description": "Similar to the server storage blocks in the 'Storage' extension, but with a better server uptime and non-global keys. Did you know the server is open source?",
+      "image": "https://extensions.penguinmod.com/images/Ikelene/serverStorageIMG.avif",
+      "by": [
+        "Ikelene"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/Gen1x/storage_plus.js",
+      "id": "storage_plus",
+      "name": "Storage Plus",
+      "description": "A storage extension with many more features. Featuring server storage (with a fast server), local storage and more!",
+      "image": "https://extensions.penguinmod.com/images/Gen1x/storage_plus.avif",
+      "by": [
+        "G1nX"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/TheShovel/qoan-renderer.js",
+      "id": "qoan-renderer",
+      "name": "MotionSprite",
+      "description": "An advanced math-based animation system",
+      "image": "https://extensions.penguinmod.com/images/TheShovel/thumbnail-motionsprite.avif",
+      "by": [
+        "TheShovel"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/Gen1x/iris-text.js",
+      "id": "iristext",
+      "name": "Iris Text",
+      "description": "A heavily-expanded text engine loosely based on Animated Text! Adds support for rich text, per-character control, and more!",
+      "image": "https://extensions.penguinmod.com/images/Gen1x/iris-text.avif",
+      "by": [
+        "G1nX"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/pooiod/Box2D.js",
+      "id": "Box2D",
+      "name": "Boxed Physics",
+      "description": "Implements the Box2D physics engine into PenguinMod, adding joints, springs, etc. This is different from TurboWarp's implementation.",
+      "image": "https://extensions.penguinmod.com/images/pooiod/B2Dimg.svg",
+      "by": [
+        "pooiod7"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/Gen1x/lighting.js",
+      "id": "lighting",
+      "name": "Lighting",
+      "description": "A fast, powerful and easy-to-use lighting engine powered by WebGL!",
+      "image": "https://extensions.penguinmod.com/images/Gen1x/lighting.avif",
+      "by": [
+        "G1nX"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/ObviousAlexC/3DMath.js",
+      "id": "3DMath",
+      "name": "3D Math",
+      "description": "A handful of utilities for making your own sprite-based 3D engine.",
+      "image": "https://extensions.penguinmod.com/images/ObviousAlexC/3DMath.svg",
+      "by": [
+        "pinksheep2917"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/MubiLop/icastrays.js",
+      "id": "icastrays",
+      "name": "iCastRays",
+      "description": "Cast rays into other sprites in your project.",
+      "image": "https://extensions.penguinmod.com/images/MubiLop/icastrays.svg",
+      "by": [
+        "cicerorph"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/derpygamer2142/gpusb3.js",
+      "id": "gpusb3",
+      "name": "GPU.sb3",
+      "description": "Use WebGPU compute shaders to accelerate your projects. Use Pen+ for rendering, not this.",
+      "image": "https://extensions.penguinmod.com/images/derpygamer2142/gpusb3.png",
+      "by": [
+        "insanetaco2000"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/Gen1x/beat_sync.js",
+      "id": "beat_sync",
+      "name": "Beat Sync",
+      "description": "An extension designed to let you sync anything in your project to a musical beat, with incredible precision.",
+      "image": "https://extensions.penguinmod.com/images/Gen1x/beat_sync.avif",
+      "by": [
+        "G1nX"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/skyhigh173/object.js",
+      "id": "object",
+      "name": "Object",
+      "description": "Handle large JSON files at an extreme speed.",
+      "image": "https://extensions.penguinmod.com/images/skyhigh173/object.svg",
+      "by": [
+        "skyhigh173"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/0znzw/ScopeVars.js",
+      "id": "ScopeVars",
+      "name": "Scope Variable",
+      "description": "Manage your variables in a block-like structure.",
+      "image": "https://extensions.penguinmod.com/images/0znzw/ScopeVars.avif",
+      "by": [
+        "yuri-kiss"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/steve0greatness/timers.js",
+      "id": "timers",
+      "name": "Extra Timers",
+      "description": "Allows for the creation and management of additional timer blocks.",
+      "image": "https://extensions.penguinmod.com/images/steve0greatness/timers.svg",
+      "by": [
+        "Steve0Greatness"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/pooiod/Dictation.js",
+      "id": "Dictation",
+      "name": "Dictation",
+      "description": "Convert your voice into text. (not supported in all browsers)",
+      "image": "https://extensions.penguinmod.com/images/pooiod/Dictation.svg",
+      "by": [
+        "pooiod7"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/TheShovel/doodlerec.js",
+      "id": "doodlerec",
+      "name": "Doodle Recognition",
+      "description": "A implementation of Google's Quick Draw image vision model",
+      "image": "https://extensions.penguinmod.com/images/TheShovel/thumbnail-doodlerec.avif",
+      "by": [
+        "TheShovel"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/sourdoggy/stylus extension.js",
+      "id": "stylus extension",
+      "name": "Stylus",
+      "description": "Get the pressure and tilt of a stylus or graphic tablet",
+      "image": "https://extensions.penguinmod.com/images/sourdoggy/stylus_ext.avif",
+      "by": [
+        "sourdoggy"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/PuzzlingGGG/ttsrV2.js",
+      "id": "ttsrV2",
+      "name": "Text To Speech: Redone",
+      "description": "A better alternitive to the base text to speech extension. Powered by the TTStool API",
+      "image": "https://extensions.penguinmod.com/images/PuzzlingGGG/tts.avif",
+      "by": [
+        "PuzzlingGGG"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/MikeDev101/cloudlink.js",
+      "id": "cloudlink",
+      "name": "CloudLink",
+      "description": "A powerful WebSocket extension for Scratch. Allows for online connectivity to servers for things like multiplayer.",
+      "image": "https://extensions.penguinmod.com/images/MikeDev101/cloudlink.svg",
+      "by": [
+        "MikeDev101"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/MikeDev101/e2ee.js",
+      "id": "e2ee",
+      "name": "E2EE",
+      "description": "A general-purpose E2EE (End-to-End Encryption) extension for Scratch.",
+      "image": "https://extensions.penguinmod.com/images/MikeDev101/e2ee.svg",
+      "by": [
+        "MikeDev101"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/MikeDev101/webrtc.js",
+      "id": "webrtc",
+      "name": "WebRTC",
+      "description": "A barebones WebRTC implementation.",
+      "image": "https://extensions.penguinmod.com/images/MikeDev101/webrtc.svg",
+      "by": [
+        "MikeDev101"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/MubiLop/spritesheeter.js",
+      "id": "spritesheeter",
+      "name": "Spritesheeter",
+      "description": "Load and manipulate spritesheets with customizable frames and XML support",
+      "image": "https://extensions.penguinmod.com/images/MubiLop/spritesheeter.avif",
+      "by": [
+        "cicerorph"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/dumzdev/removebg.js",
+      "id": "removebg",
+      "name": "Background Remover",
+      "description": "Removes background from images.",
+      "image": "https://extensions.penguinmod.com/images/dumzdev/removebgbanner.svg",
+      "by": [
+        "dumzdev"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/MubiLop/penguinhook.js",
+      "id": "MubiLop/penguinhook",
+      "name": "PenguinHook",
+      "description": "Send Webhook requests, that can be Discord or any type of webhook.",
+      "image": "https://extensions.penguinmod.com/images/MubiLop/penguinhook.avif",
+      "by": [
+        "cicerorph"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/MubiLop/numutils.js",
+      "id": "MubiLop/numutils",
+      "name": "Number Utilities",
+      "description": "Adds blocks for number formatting and manipulation.",
+      "image": "https://extensions.penguinmod.com/images/MubiLop/numutils.avif",
+      "by": [
+        "cicerorph"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/jwklong/mathematics.js",
+      "id": "mathematics",
+      "name": "Mathematics",
+      "description": "Complicated maths extension for nerds.",
+      "image": "https://extensions.penguinmod.com/images/jwklong/mathematics.avif",
+      "by": [
+        "jwklong"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/qxsck/big-decimal.js",
+      "id": "big-decimal",
+      "name": "Big Decimal",
+      "description": "High precision operations. (Support decimals)",
+      "image": "https://extensions.penguinmod.com/images/qxsck/big-decimal.svg",
+      "by": [
+        "qxsck"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/ddededodediamante/dateFormatV2.js",
+      "id": "dateFormatV2",
+      "name": "Date Format",
+      "description": "Manage, format and compare dates.",
+      "image": "https://extensions.penguinmod.com/images/ddededodediamante/dateFormat.svg",
+      "by": [
+        "ddededodediamante"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/Embin/embintranslation.js",
+      "id": "Embin/embintranslation",
+      "name": "Translation Keys",
+      "description": "Use translation keys in your projects for multi-language support",
+      "image": "https://extensions.penguinmod.com/images/Embin/embintranslation.avif",
+      "by": [
+        "embinmc"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/DogeisCut/YetAnotherStringExtension.js",
+      "id": "YetAnotherStringExtension",
+      "name": "Yet Another String Extension",
+      "description": "A small collection of utilty blocks intended to make managing strings much, much easier.",
+      "image": "https://extensions.penguinmod.com/images/DogeisCut/YetAnotherStringExtension.svg",
+      "by": [
+        "DogeisCut"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/DogeisCut/dogeiscutRegularExpressions.js",
+      "id": "dogeiscutRegularExpressions",
+      "name": "Regular Expressions",
+      "description": "Create, modify, filter, and more with the new regular expression type.",
+      "image": "https://extensions.penguinmod.com/images/DogeisCut/dogeiscutRegularExpressions.svg",
+      "by": [
+        "DogeisCut"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/DogeisCut/dogeiscutSet.js",
+      "id": "dogeiscutSet",
+      "name": "Sets",
+      "description": "Store non-repeating, unordered data super efficiently in sets.",
+      "image": "https://extensions.penguinmod.com/images/DogeisCut/dogeiscutSet.svg",
+      "by": [
+        "DogeisCut"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/Div/divIterators.js",
+      "id": "divIterators",
+      "name": "Iterators",
+      "description": "Transform and iterate over different types of collections and more.",
+      "image": "https://extensions.penguinmod.com/images/Div/divIterators.svg",
+      "by": [
+        "Dicuo"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/Div/divAlgEffects.js",
+      "id": "divAlgEffects",
+      "name": "Algebraic Effects",
+      "description": "Intercept custom actions in your scripts to pause, resume, or redirect their flow using modular handlers.",
+      "image": "https://extensions.penguinmod.com/images/Div/divAlgEffects.svg",
+      "by": [
+        "Dicuo"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/Div/divVecQuat.js",
+      "id": "divVecQuat",
+      "name": "3D Vectors & Quaternions",
+      "description": "Perform 3D Math and Rotations with Vectors and Quaternions",
+      "image": "https://extensions.penguinmod.com/images/Div/divVecQuat.svg",
+      "by": [
+        "Dicuo"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/Faunks/Blobs.js",
+      "id": "Blobs",
+      "name": "Blobs",
+      "description": "An extension made for handling blobs which can be used to store files. Allows to easily make blobs for the Js extension",
+      "image": "https://extensions.penguinmod.com/images/Faunks/Blobs.avif",
+      "by": [
+        "Faunks"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/Gen1x/random_utils.js",
+      "id": "random_utils",
+      "name": "Random Utilities",
+      "description": "Many blocks related to generating random values, including seed-based number generation, true number generation, UUID's, random strings, etc.",
+      "image": "https://extensions.penguinmod.com/images/Gen1x/randomutils.avif",
+      "by": [
+        "G1nX"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/MubiLop/toastnotifs.js",
+      "id": "toastnotifs",
+      "name": "Toast Notifications",
+      "description": "Did you want alerts? Notifications that are easily customizable? This is the only and best notification extension!",
+      "image": "https://extensions.penguinmod.com/images/MubiLop/toastnotifs.avif",
+      "by": [
+        "cicerorph"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/LordCat0/ProjectInterfaces.js",
+      "id": "ProjectInterfaces",
+      "name": "Project Interfaces",
+      "description": "Effortlessly create intuitive graphical user interfaces in your projects.",
+      "image": "https://extensions.penguinmod.com/images/LordCat0/ProjectInterfaces.avif",
+      "by": [
+        "LordCat0"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/justablock/gitpenguin.js",
+      "id": "gitpenguin",
+      "name": "Git Penguin",
+      "description": "Make requests and control the files for your GitHub repository.",
+      "image": "https://extensions.penguinmod.com/images/justablock/gitpenguin.avif",
+      "by": [
+        "justablock"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/SammerLOL/pangapi.js",
+      "id": "pangapi",
+      "name": "Pang API",
+      "description": "Fetch information from the PenguinMod API.",
+      "image": "https://extensions.penguinmod.com/images/SammerLOL/pangapi.avif",
+      "by": [
+        "oc9x97"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/RubyDevs/turboweather.js",
+      "id": "turboweather",
+      "name": "TurboWeather",
+      "description": "Show weather and location data for any place in our world. Data that could be used for doxxing is deleted from results.",
+      "image": "https://extensions.penguinmod.com/images/RubyDevs/turboweather.avif",
+      "by": [
+        "RubyDevs"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/bruhbeast-pixel/CockatielLocation.js",
+      "id": "CockatielLocation",
+      "name": "Cockatiel Location",
+      "description": "Fetch Users' IP Addresses and Location.",
+      "image": "https://extensions.penguinmod.com/images/bruhbeast-pixel/CockatielLocation.svg",
+      "by": [
+        "bruhbeast-pixel"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/NamelessCat/corsproxy.js",
+      "id": "corsproxy",
+      "name": "CORS Proxy",
+      "description": "Accessible CORS Proxies for fetching information with PenguinMod.",
+      "image": "https://extensions.penguinmod.com/images/NamelessCat/corsproxy.avif",
+      "by": [
+        "NamelessCat"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/TheShovel/extexp.js",
+      "id": "extexp",
+      "name": "Extension Exposer",
+      "description": "Access the raw functions from other extensions.",
+      "image": "https://extensions.penguinmod.com/images/TheShovel/placeholder-extexp.avif",
+      "by": [
+        "TheShovel"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/Ashime/MoreFields.js",
+      "id": "MoreFields",
+      "name": "More Fields",
+      "description": "Custom Field Types",
+      "image": "https://extensions.penguinmod.com/images/0znzw/MoreFields.avif",
+      "by": [
+        "yuri-kiss"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/DogeisCut/BeepBoxPlayer.js",
+      "id": "DogeisCut/BeepBoxPlayer",
+      "name": "Beepbox Player",
+      "description": "Play, edit, and read songs from any BeepBox mod directly from the URL or JSON!",
+      "image": "https://extensions.penguinmod.com/images/DogeisCut/BeepBoxPlayer.svg",
+      "by": [
+        "DogeisCut"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/Anonymous_cat1/updateFile.js",
+      "id": "updateFile",
+      "name": "Update File (Direct Access)",
+      "description": "A simple extension that uses the File System Access API to update files dynamically.",
+      "image": "https://extensions.penguinmod.com/images/Anonymous_cat1/updateFile.svg",
+      "by": [
+        "Anonymous-cat1"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/MubiLop/yeetyourfiles.js",
+      "id": "yeetyourfiles",
+      "name": "YeetYourFiles",
+      "description": "Upload files to the cloud by throwing it to outer space!",
+      "image": "https://extensions.penguinmod.com/images/MubiLop/yeetyourfiles.png",
+      "by": [
+        "cicerorph"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/Codefoxy/cfupload.js",
+      "id": "cfupload.svg",
+      "name": "File Upload",
+      "description": "Upload files to the Network, can also used with Files extension.",
+      "image": "https://extensions.penguinmod.com/images/Codefoxy/cfupload.svg",
+      "by": [
+        "Codefoxy"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/pooiod/VideoSharing.js",
+      "id": "VideoSharing",
+      "name": "Video Sharing",
+      "description": "Share your screen or camera to your projects!",
+      "image": "https://extensions.penguinmod.com/images/pooiod/VideoSharing.svg",
+      "by": [
+        "pooiod7"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/pooiod/WindowHasher.js",
+      "id": "WindowHasher",
+      "name": "WindowHasher",
+      "description": "Interact with URL hash: the part of the URL after a hashtag",
+      "image": "https://extensions.penguinmod.com/images/pooiod/WindowHasher.avif",
+      "by": [
+        "pooiod7"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/pooiod/Scratchblocks.js",
+      "id": "Scratchblocks",
+      "name": "Scratchblocks",
+      "description": "Generate blocks in the Scratch3, or Scratch2 format.",
+      "image": "https://extensions.penguinmod.com/images/pooiod/Scratchblocks.svg",
+      "by": [
+        "pooiod7"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/MubiLop/authpenguin.js",
+      "id": "authpenguin",
+      "name": "AuthPenguin",
+      "description": "Authenticate with anything and everything!",
+      "image": "https://extensions.penguinmod.com/images/MubiLop/authpenguin.avif",
+      "by": [
+        "cicerorph"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/Ikelene/googleAuthExtension.js",
+      "id": "googleAuthExtension",
+      "name": "Google Auth",
+      "description": "Login with Google to your projects. Allows getting a name, profile picture and email from the google account.",
+      "image": "https://extensions.penguinmod.com/images/Ikelene/ExtensionBanner.avif",
+      "by": [
+        "Ikelene"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/NotHouse/DiscordAuth.js",
+      "id": "DiscordAuth",
+      "name": "Discord Auth",
+      "description": "Login with discord to your projects. Identify users by ID and username in a secure and easy way!",
+      "image": "https://extensions.penguinmod.com/images/NotHouse/DiscordAuth-banner.avif",
+      "by": [
+        "enderhacker"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/bop_tw/Twitch.js",
+      "id": "Twitch",
+      "name": "Twitch",
+      "description": "Communicate with your Twitch Chat on PenguinMod!\n\nPenguinMod is not affiliated with Twitch.",
+      "image": "https://extensions.penguinmod.com/images/bop_tw/Twitch.avif",
+      "by": [
+        "bop_tw"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/Gen1x/chess-ext.js",
+      "id": "chess-ext",
+      "name": "Chess",
+      "description": "A powerful extension that lets you manage a chessboard, customize it, use Stockfish 17 (via API), a local chess engine (Lozza) and much, MUCH more!",
+      "image": "https://extensions.penguinmod.com/images/Gen1x/chess-ext.avif",
+      "by": [
+        "G1nX"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/Gen1x/CATS.js",
+      "id": "CATS",
+      "name": "CATS",
+      "description": "Blocks related to cats.",
+      "image": "https://extensions.penguinmod.com/images/Gen1x/cats.avif",
+      "by": [
+        "G1nX"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/WAYLIVES/FreeServers.js",
+      "id": "FreeServers",
+      "name": "Free Servers",
+      "description": "Here you can find a free server for your projects. And also check whether it is working now or not.",
+      "image": "https://extensions.penguinmod.com/images/WAYLIVES/FreeServersIMG.svg",
+      "by": [
+        "WAYLIVES"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/VeryGoodScratcher42/More-Types.js",
+      "id": "More-Types",
+      "name": "More Types",
+      "description": "Adds more value types to PenguinMod, implementing Functions, Objects, Arrays, Sets, Maps, Symbols and Nothing.",
+      "image": "https://extensions.penguinmod.com/images/VeryGoodScratcher42/More-Types.avif",
+      "by": [
+        "VeryGoodScratcher42"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/TheShovel/oneko.js",
+      "id": "oneko",
+      "name": "oneko",
+      "description": "Cute cat that follows you on the block area.",
+      "image": "https://extensions.penguinmod.com/images/TheShovel/thumbnail-oneko.avif",
+      "by": [
+        "TheShovel"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/MrRedstonia/counterplusplus.js",
+      "id": "counterplusplus",
+      "name": "Counter++",
+      "description": "Count anything, at any time, in PenguinMod!",
+      "image": "https://extensions.penguinmod.com/images/MrRedstonia/counterplusplus.avif",
+      "by": [
+        "MrRedstonia"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/Monochromasity/howmanylines.js",
+      "id": "howmanylines",
+      "name": "How many lines?",
+      "description": "Blocks to determine the amount of new lines in a piece of text.",
+      "image": "https://extensions.penguinmod.com/images/Monochromasity/placeholder-howmanylines.avif",
+      "by": [
+        "Monochromasity"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/Fruits555000/PaintUtils.js",
+      "id": "PaintUtils",
+      "name": "Paint Utils",
+      "description": "A colour extension that lets you mix colours.",
+      "image": "https://extensions.penguinmod.com/images/Fruits555000/PaintUtils.svg",
+      "by": [
+        "Fruits555000"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/DogeisCut/Resolution.js",
+      "id": "Resolution",
+      "name": "Resolution",
+      "description": "Provides utility blocks that simplify the creation of projects with dynamic resolution support.",
+      "image": "https://extensions.penguinmod.com/images/DogeisCut/Resolution.svg",
+      "by": [
+        "DogeisCut"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/gaimerI17/DeviceMotion.js",
+      "id": "deviceMotion",
+      "name": "Device Motion",
+      "description": "Use Device Motion API to get rotation or movement of the device. Works best on mobile devices. Thumbnail by Dillon.",
+      "image": "https://extensions.penguinmod.com/images/gaimerI17/DeviceMotion.avif",
+      "by": [
+        "gaimerI"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/gaimerI17/crypto.js",
+      "id": "crypto",
+      "name": "Cryptography",
+      "description": "Hash, encrypt and verify values using various algorithms. Actual security not guaranteed",
+      "image": "https://extensions.penguinmod.com/images/gaimerI17/crypto.avif",
+      "by": [
+        "gaimerI"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/NotHouse/OnlineCaptcha.js",
+      "id": "OnlineCaptcha",
+      "name": "Online Captcha",
+      "description": "Protect your project with simple, easy to use captcha implementation. Fully client-side, bypass-proof captcha solution!",
+      "image": "https://extensions.penguinmod.com/images/NotHouse/OnlineCaptcha-banner.avif",
+      "by": [
+        "enderhacker"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/Gen1x/better_storage.js",
+      "id": "better_storage",
+      "name": "Better Storage",
+      "description": "Like PenguinMod's Storage Extension, but with a couple more features, and faster servers.",
+      "image": "https://extensions.penguinmod.com/images/Gen1x/betterstorage.avif",
+      "by": [
+        "G1nX"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/Gen1x/mouth_washer.js",
+      "id": "mouth_washer",
+      "name": "Mouth Washer",
+      "description": "Includes many utilities related to cleaning bad words, swearing and profanity. Thought of as an extra layer of security for filtering messages.\n\n(ft. violet and jwklong)",
+      "image": "https://extensions.penguinmod.com/images/Gen1x/mw-placeholder.avif",
+      "by": [
+        "G1nX"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/electricfuzzball_pm/firealarm.js",
+      "id": "firealarm",
+      "name": "Smoke Detector",
+      "description": "Plays a beep every 30 seconds.",
+      "image": "https://extensions.penguinmod.com/images/electricfuzzball_pm/firealarm.svg",
+      "by": [
+        "ElectricFuzzball_PM"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/electricfuzzball_pm/StageBrah.js",
+      "id": "StageBrah",
+      "name": "Stage Brah",
+      "description": "Spawn Brah cats in your codespace!",
+      "image": "https://extensions.penguinmod.com/images/electricfuzzball_pm/StageBrah.svg",
+      "by": [
+        "ElectricFuzzball_PM"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/electricfuzzball_pm/MIDI.js",
+      "id": "MIDI",
+      "name": "MIDI Controller",
+      "description": "Use a MIDI keyboard to interact with projects!",
+      "image": "https://extensions.penguinmod.com/images/electricfuzzball_pm/MIDI.svg",
+      "by": [
+        "ElectricFuzzball_PM"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/AndrewGaming587/agBuffer.js",
+      "id": "agBuffer",
+      "name": "Array Buffers",
+      "description": "Read, parse, and write raw data efficiently using Array Buffers",
+      "image": "https://extensions.penguinmod.com/images/AndrewGaming587/agBuffer.svg",
+      "by": [
+        "AndrewGaming587"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/electricfuzzball_pm/blackMold.js",
+      "id": "blackMold",
+      "name": "Black Mold",
+      "description": "mmmmm black mold",
+      "image": "https://extensions.penguinmod.com/images/electricfuzzball_pm/blackMold.svg",
+      "by": [
+        "ElectricFuzzball_PM"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/NishiOwO/ode.js",
+      "id": "ODEE",
+      "name": "ODE",
+      "description": "3D physics using ODE.",
+      "image": "https://extensions.penguinmod.com/images/NishiOwO/ode.svg",
+      "by": [
+        "NishiOwO"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/NishiOwO/turbosynth.js",
+      "id": "TurboSynth",
+      "name": "TurboSynth",
+      "description": "Synthesizer that uses TurboSynth.",
+      "image": "https://extensions.penguinmod.com/images/NishiOwO/turbosynth.svg",
+      "by": [
+        "NishiOwO"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/NishiOwO/libxmp.js",
+      "id": "nishiowoLibxmpp",
+      "name": "Libxmp",
+      "description": "Play tracker modules using Libxmp.",
+      "image": "https://extensions.penguinmod.com/images/NishiOwO/libxmp.svg",
+      "by": [
+        "NishiOwO"
+      ]
+    },
+    {
+      "slug": "https://extensions.penguinmod.com/extensions/AndrewGaming587/agWASM.js",
+      "id": "agWASM",
+      "name": "WebAssembly",
+      "description": "A way to interface with Javascript's WebAssembly API from PenguinMod! Javascript V2 extension heavily recommended.",
+      "image": "https://extensions.penguinmod.com/images/AndrewGaming587/agWASM.svg",
+      "by": [
+        "AndrewGaming587"
+      ]
+    }
+  ]
+}

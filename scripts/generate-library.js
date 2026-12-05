@@ -12,14 +12,15 @@ const extensions = JSON.parse(readFileSync(extensionsPath, "utf-8"));
 const library = {
   extensions: extensions
     .map((ext) => ({
-      slug: `${ext.url}`,
+      slug: `${ext.url || ext.slug || ext.code}`,
       id: ext.id,
       name: ext.name,
       description: ext.description,
-      image: `${ext.thumb}` || `https://gaiawindwave90.github.io/gm-extensions/images/GaiaWindWave90/PonySpawner.png`,
+      image: `${ext.thumb || ext.image || ext.banner || 'https://potentiamod.github.io/extensions/img/placeholder.png'}`,
 	  by: ext.credits.split(",").map((name) => ({ name: name.trim() })),
     })),
 };
 
 writeFileSync(outputPath, JSON.stringify(library, null, 2) + "\n");
 console.log(`Generated ${library.extensions.length} extensions`);
+console.log(`✓ Library generated successfully!`);
