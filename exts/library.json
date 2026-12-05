@@ -1,0 +1,106 @@
+{
+  "extensions": [
+    {
+      "slug": "https://gaiawindwave90.github.io/gm-extensions/GaiaWindWave90/GaiaBlocks.js",
+      "id": "gaiaBlocks",
+      "name": "Gaia Utilities",
+      "description": "Wonderful utility blocks!",
+      "image": "https://gaiawindwave90.github.io/gm-extensions/images/GaiaWindWave90/GaiaBlocks.svg",
+      "by": [
+        {
+          "name": "GaiaWindWave90 and other users"
+        }
+      ]
+    },
+    {
+      "slug": "https://gaiawindwave90.github.io/gm-extensions/GaiaWindWave90/GaiaGPT.js",
+      "id": "gaiaGPT",
+      "name": "GaiaGPT",
+      "description": "A GaiaMod modification of Pang AI with more prompts.",
+      "image": "https://gaiawindwave90.github.io/gm-extensions/images/GaiaWindWave90/GaiaGPT.png",
+      "by": [
+        {
+          "name": "logise1123"
+        },
+        {
+          "name": "GaiaWindWave90"
+        }
+      ]
+    },
+    {
+      "slug": "https://gaiawindwave90.github.io/gm-extensions/GaiaWindWave90/GTPPrompts.js",
+      "id": "GPTPrompts",
+      "name": "Prompts",
+      "description": "Prompts made for Gaia AI. Inspired by the prompts extension found in Snail-IDE.",
+      "image": "https://gaiawindwave90.github.io/gm-extensions/images/GaiaWindWave90/GTPPrompts.png",
+      "by": [
+        {
+          "name": "GaiaWindWave90"
+        }
+      ]
+    },
+    {
+      "slug": "https://gaiawindwave90.github.io/gm-extensions/GaiaWindWave90/SpinachFacts.js",
+      "id": "ahoySpinach",
+      "name": "Spinach Facts",
+      "description": "An extension about spinach! Based on Gen1x's CATS, MrIncredibleMaker's DOGS and pooiod7's Raccoon Facts extensions.",
+      "image": "https://gaiawindwave90.github.io/gm-extensions/images/GaiaWindWave90/SpinachFacts.png",
+      "by": [
+        {
+          "name": "GaiaWindWave90"
+        }
+      ]
+    },
+    {
+      "slug": "https://gaiawindwave90.github.io/gm-extensions/GaiaWindWave90/PenguinAttack.js",
+      "id": "penguinAttack",
+      "name": "Penguin Attack!",
+      "description": "Edited version of the Fire in the Hole extension.",
+      "image": "https://gaiawindwave90.github.io/gm-extensions/images/GaiaWindWave90/PenguinAttack.png",
+      "by": [
+        {
+          "name": "GaiaWindWave90"
+        }
+      ]
+    },
+    {
+      "slug": "https://gaiawindwave90.github.io/gm-extensions/GaiaWindWave90/Webcamrecorder.js",
+      "id": "Webcamrecorder",
+      "name": "Webcam Recorder",
+      "description": "Records videos straight out of webcam.",
+      "image": "https://gaiawindwave90.github.io/gm-extensions/images/GaiaWindWave90/Webcamrecorder.png",
+      "by": [
+        {
+          "name": "-SIPC-"
+        },
+        {
+          "name": "GaiaWindWave90"
+        }
+      ]
+    },
+    {
+      "slug": "https://gaiawindwave90.github.io/gm-extensions/GaiaWindWave90/DingDongDitch.js",
+      "id": "dingDongDitch",
+      "name": "Ding Dong Ditch",
+      "description": "Something I did for fun.",
+      "image": "https://gaiawindwave90.github.io/gm-extensions/images/GaiaWindWave90/DingDongDitch.svg",
+      "by": [
+        {
+          "name": "GaiaWindWave90"
+        }
+      ]
+    },
+    {
+      "slug": "https://gaiawindwave90.github.io/gm-extensions/GaiaWindWave90/PonySpawner.js",
+      "id": "ponyspawn",
+      "name": "Pony Spawner",
+      "description": "Spawn characters from MLP:FIM for fun!",
+      "image": "https://gaiawindwave90.github.io/gm-extensions/images/GaiaWindWave90/PonySpawner.png",
+      "by": [
+        {
+          "name": "GaiaWindWave90"
+        }
+      ]
+    }
+  ]
+}

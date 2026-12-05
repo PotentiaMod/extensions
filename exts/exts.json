@@ -1,0 +1,66 @@
+[
+  {
+    "name": "Gaia Utilities",
+	"id": "gaiaBlocks",
+    "description": "Wonderful utility blocks!",
+    "url": "https://gaiawindwave90.github.io/gm-extensions/GaiaWindWave90/GaiaBlocks.js",
+    "thumb": "https://gaiawindwave90.github.io/gm-extensions/images/GaiaWindWave90/GaiaBlocks.svg",
+    "credits": "GaiaWindWave90 and other users"
+  },
+    {
+    "name": "GaiaGPT",
+	"id": "gaiaGPT",
+    "description": "A GaiaMod modification of Pang AI with more prompts.",
+    "url": "https://gaiawindwave90.github.io/gm-extensions/GaiaWindWave90/GaiaGPT.js",
+    "thumb": "https://gaiawindwave90.github.io/gm-extensions/images/GaiaWindWave90/GaiaGPT.png",
+    "credits": "logise1123, GaiaWindWave90"
+  },
+      {
+    "name": "Prompts",
+	"id": "GPTPrompts",
+    "description": "Prompts made for Gaia AI. Inspired by the prompts extension found in Snail-IDE.",
+    "url": "https://gaiawindwave90.github.io/gm-extensions/GaiaWindWave90/GTPPrompts.js",
+    "thumb": "https://gaiawindwave90.github.io/gm-extensions/images/GaiaWindWave90/GTPPrompts.png",
+    "credits": "GaiaWindWave90"
+  },
+      {
+    "name": "Spinach Facts",
+	"id": "ahoySpinach",
+    "description": "An extension about spinach! Based on Gen1x's CATS, MrIncredibleMaker's DOGS and pooiod7's Raccoon Facts extensions.",
+    "url": "https://gaiawindwave90.github.io/gm-extensions/GaiaWindWave90/SpinachFacts.js",
+    "thumb": "https://gaiawindwave90.github.io/gm-extensions/images/GaiaWindWave90/SpinachFacts.png",
+    "credits": "GaiaWindWave90"
+  },
+       {
+    "name": "Penguin Attack!",
+	"id": "penguinAttack",
+    "description": "Edited version of the Fire in the Hole extension.",
+    "url": "https://gaiawindwave90.github.io/gm-extensions/GaiaWindWave90/PenguinAttack.js",
+    "thumb": "https://gaiawindwave90.github.io/gm-extensions/images/GaiaWindWave90/PenguinAttack.png",
+    "credits": "GaiaWindWave90"
+  },
+       {
+    "name": "Webcam Recorder",
+	"id": "Webcamrecorder",
+    "description": "Records videos straight out of webcam.",
+    "url": "https://gaiawindwave90.github.io/gm-extensions/GaiaWindWave90/Webcamrecorder.js",
+    "thumb": "https://gaiawindwave90.github.io/gm-extensions/images/GaiaWindWave90/Webcamrecorder.png",
+    "credits": "-SIPC-, GaiaWindWave90"
+  },
+  {
+    "name": "Ding Dong Ditch",
+    "id": "dingDongDitch",
+    "description": "Something I did for fun.",
+    "url": "https://gaiawindwave90.github.io/gm-extensions/GaiaWindWave90/DingDongDitch.js",
+    "thumb": "https://gaiawindwave90.github.io/gm-extensions/images/GaiaWindWave90/DingDongDitch.svg",
+    "credits": "GaiaWindWave90"
+  },
+  {
+    "name": "Pony Spawner",
+    "id": "ponyspawn",
+    "description": "Spawn characters from MLP:FIM for fun!",
+    "url": "https://gaiawindwave90.github.io/gm-extensions/GaiaWindWave90/PonySpawner.js",
+    "thumb": "https://gaiawindwave90.github.io/gm-extensions/images/GaiaWindWave90/PonySpawner.png",
+    "credits": "GaiaWindWave90"
+  }
+ ]

@@ -86,6 +86,19 @@
       ]
     },
 	{
+      "slug": "GaiaWindWave90/CocreaFetch",
+      "id": "cocreaFetch",
+      "name": "Cocrea Fetch",
+      "description": "Fetches API from Cocrea or Gandi IDE. Original by Fath11.",
+      "image": "images/GaiaWindWave90/CocreaFetch.png",
+      "by": [
+        {
+          "name": "Fath11",
+          "link": "https://scratch.mit.edu/users/fath11/"
+        }
+      ]
+    },
+	{
       "slug": "GaiaWindWave90/DingDongDitch",
       "id": "dingDongDitch",
       "name": "Ding Dong Ditch",
