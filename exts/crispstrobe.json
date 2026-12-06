@@ -1,0 +1,417 @@
+{
+  "extensions": [
+    {
+      "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/ev3dev_py_transpile.js",
+      "id": "CrispStrobe/ev3dev_py_transpile",
+      "name": "LEGO EV3Dev Python",
+      "description": "Control EV3Dev via Live Streaming or generate/run Python code on the brick.",
+      "image": "https://crispstrobe.github.io/extensions/images/CrispStrobe/ev3dev_py_transpile.svg",
+      "by": [
+        "CrispStrobe"
+      ],
+      "tag": [
+        "crispstrobe"
+      ]
+    },
+    {
+      "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/ev3_lms_transpile.js",
+      "id": "ev3lms",
+      "name": "LEGO EV3 LMS Transpiler",
+      "description": "Supports both Live Streaming and transpiling to LMS bytecode for original EV3 firmware.",
+      "image": "https://crispstrobe.github.io/extensions/images/CrispStrobe/ev3_lms_transpile.svg",
+      "by": [
+        "CrispStrobe"
+      ],
+      "tag": [
+        "crispstrobe"
+      ]
+    },
+    {
+      "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/legoboost_universal.js",
+      "id": "legoboostunified",
+      "name": "LEGO Boost Universal",
+      "description": "Universal control for LEGO Boost (BLE/Scratch Link/Bridge).",
+      "image": "https://crispstrobe.github.io/extensions/images/CrispStrobe/legoboost_universal.svg",
+      "by": [
+        "CrispStrobe"
+      ],
+      "tag": [
+        "crispstrobe"
+      ]
+    },
+    {
+      "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/legonxt_transpile_universal.js",
+      "id": "legonxt",
+      "name": "LEGO NXT Universal",
+      "description": "Universal connection (BTC, Scratch Link, Bridge). Supports both Live Streaming and NXC Compilation.",
+      "image": "https://crispstrobe.github.io/extensions/images/CrispStrobe/legonxt_transpile_universal.svg",
+      "by": [
+        "CrispStrobe"
+      ],
+      "tag": [
+        "crispstrobe"
+      ]
+    },
+    {
+      "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/legospike_turbowarp_transpile.js",
+      "id": "spikeprime",
+      "name": "LEGO SPIKE Prime / Robot Inventor",
+      "description": "Control a SPIKE Prime or Robot Inventor hub over Scratch Link, Web Bluetooth or a local bridge, on either firmware generation, and transpile blocks to SPIKE Python.",
+      "image": "https://crispstrobe.github.io/extensions/images/CrispStrobe/legospike_turbowarp_transpile.svg",
+      "by": [
+        "CrispStrobe"
+      ],
+      "tag": [
+        "crispstrobe"
+      ]
+    },
+    {
+      "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/lego_poweredup.js",
+      "id": "legopoweredup",
+      "name": "LEGO Powered Up",
+      "description": "Control LEGO Powered Up hubs and motors.",
+      "image": "https://crispstrobe.github.io/extensions/images/CrispStrobe/lego_poweredup.svg",
+      "by": [
+        "CrispStrobe"
+      ],
+      "tag": [
+        "crispstrobe"
+      ]
+    },
+    {
+      "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/lego_wedo2_universal.js",
+      "id": "wedo2unified",
+      "name": "LEGO WeDo 2.0 Universal",
+      "description": "Universal control for LEGO WeDo 2.0 sets (BLE/Scratch Link).",
+      "image": "https://crispstrobe.github.io/extensions/undefined",
+      "by": [
+        "CrispStrobe"
+      ],
+      "tag": [
+        "crispstrobe"
+      ]
+    },
+    {
+      "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/legospikeprime_btc_scratchlink.js",
+      "id": "spikeprimeBTC",
+      "name": "LEGO Spike Prime (Legacy)",
+      "description": "Control Spike Prime via Scratch Link (Old Firmware/BTC).",
+      "image": "https://crispstrobe.github.io/extensions/undefined",
+      "by": [
+        "CrispStrobe"
+      ],
+      "tag": [
+        "crispstrobe"
+      ]
+    },
+    {
+      "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/legospike_ble.js",
+      "id": "spikeprimeble",
+      "name": "LEGO Spike Prime (BLE)",
+      "description": "Control Spike Prime via Bluetooth Low Energy (New Firmware).",
+      "image": "https://crispstrobe.github.io/extensions/undefined",
+      "by": [
+        "CrispStrobe"
+      ],
+      "tag": [
+        "crispstrobe"
+      ]
+    },
+    {
+      "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/legospike_bridge.js",
+      "id": "spikeprimeBridge",
+      "name": "LEGO Spike Bridge",
+      "description": "Bridge connection utility for LEGO Spike.",
+      "image": "https://crispstrobe.github.io/extensions/undefined",
+      "by": [
+        "CrispStrobe"
+      ],
+      "tag": [
+        "crispstrobe"
+      ]
+    },
+    {
+      "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/legospikeprime_ble.js",
+      "id": "legospikeprimeBLE",
+      "name": "LEGO Spike Prime (BLE Alt)",
+      "description": "Alternative BLE control for Spike Prime.",
+      "image": "https://crispstrobe.github.io/extensions/undefined",
+      "by": [
+        "CrispStrobe"
+      ],
+      "tag": [
+        "crispstrobe"
+      ]
+    },
+    {
+      "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/ev3_universal.js",
+      "id": "ev3comprehensive",
+      "name": "LEGO EV3 Universal",
+      "description": "Universal control for LEGO EV3 Mindstorms (Direct/LMS).",
+      "image": "https://crispstrobe.github.io/extensions/images/CrispStrobe/ev3_universal.svg",
+      "by": [
+        "CrispStrobe"
+      ],
+      "tag": [
+        "crispstrobe"
+      ]
+    },
+    {
+      "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/ev3_direct.js",
+      "id": "legoev3direct",
+      "name": "LEGO EV3 Direct",
+      "description": "Direct control connection for LEGO EV3 (Streaming only).",
+      "image": "https://crispstrobe.github.io/extensions/images/CrispStrobe/ev3_direct.svg",
+      "by": [
+        "CrispStrobe"
+      ],
+      "tag": [
+        "crispstrobe"
+      ]
+    },
+    {
+      "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/circuitcubes.js",
+      "id": "circuitcubes",
+      "name": "Circuit Cubes",
+      "description": "Drive the three channels of a Circuit Cubes Bluetooth Cube over Web Bluetooth.",
+      "image": "https://crispstrobe.github.io/extensions/undefined",
+      "by": [
+        "CrispStrobe"
+      ],
+      "tag": [
+        "crispstrobe"
+      ]
+    },
+    {
+      "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/arrays.js",
+      "id": "arrays",
+      "name": "Arrays & Vectors",
+      "description": "Advanced manipulation of arrays, vectors, and tensors.",
+      "image": "https://crispstrobe.github.io/extensions/undefined",
+      "by": [
+        "CrispStrobe"
+      ],
+      "tag": [
+        "crispstrobe"
+      ]
+    },
+    {
+      "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/circuit.js",
+      "id": "circuit",
+      "name": "Circuit",
+      "description": "Board instruments and controls for the circuit simulator.",
+      "image": "https://crispstrobe.github.io/extensions/undefined",
+      "by": [
+        "CrispStrobe"
+      ],
+      "tag": [
+        "crispstrobe"
+      ]
+    },
+    {
+      "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/csp.js",
+      "id": "csp",
+      "name": "CSP Solver",
+      "description": "Simple Constraint-Satisfaction-Problem solver.",
+      "image": "https://crispstrobe.github.io/extensions/undefined",
+      "by": [
+        "CrispStrobe"
+      ],
+      "tag": [
+        "crispstrobe"
+      ]
+    },
+    {
+      "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/ledcube.js",
+      "id": "ledcube",
+      "name": "LED Cube",
+      "description": "Animate a 4x4x4 LED cube: set voxels, fill layers, shift patterns.",
+      "image": "https://crispstrobe.github.io/extensions/undefined",
+      "by": [
+        "CrispStrobe"
+      ],
+      "tag": [
+        "crispstrobe"
+      ]
+    },
+    {
+      "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/gamepad.js",
+      "id": "universalgamepad",
+      "name": "Gamepad",
+      "description": "Use game controllers to control your project.",
+      "image": "https://crispstrobe.github.io/extensions/undefined",
+      "by": [
+        "CrispStrobe"
+      ],
+      "tag": [
+        "crispstrobe"
+      ]
+    },
+    {
+      "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/planetemaths.js",
+      "id": "planetemaths",
+      "name": "Planète Maths",
+      "description": "Additional advanced math operations.",
+      "image": "https://crispstrobe.github.io/extensions/undefined",
+      "by": [
+        "CrispStrobe"
+      ],
+      "tag": [
+        "crispstrobe"
+      ]
+    },
+    {
+      "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/stc12live.js",
+      "id": "stc12live",
+      "name": "STC12 Live",
+      "description": "Connect to a real STC12 / 8051 chip over USB serial.",
+      "image": "https://crispstrobe.github.io/extensions/undefined",
+      "by": [
+        "CrispStrobe"
+      ],
+      "tag": [
+        "crispstrobe"
+      ]
+    },
+    {
+      "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/bitops.js",
+      "id": "bitops",
+      "name": "Bit operations",
+      "description": "Bitwise AND, OR, XOR, NOT and shifts for hardware code.",
+      "image": "https://crispstrobe.github.io/extensions/undefined",
+      "by": [
+        "CrispStrobe"
+      ],
+      "tag": [
+        "crispstrobe"
+      ]
+    },
+    {
+      "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/devices.js",
+      "id": "devices",
+      "name": "Devices",
+      "description": "Servo, motor, relay, sensor, display and NeoPixel blocks for circuit projects.",
+      "image": "https://crispstrobe.github.io/extensions/undefined",
+      "by": [
+        "CrispStrobe"
+      ],
+      "tag": [
+        "crispstrobe"
+      ]
+    },
+    {
+      "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/microbitplus.js",
+      "id": "microbitplus",
+      "name": "micro:bit+",
+      "description": "A fuller micro:bit block set — display, sensors, pins, radio — for the MicroPython simulator.",
+      "image": "https://crispstrobe.github.io/extensions/undefined",
+      "by": [
+        "CrispStrobe"
+      ],
+      "tag": [
+        "crispstrobe"
+      ]
+    },
+    {
+      "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/circuitplayground.js",
+      "id": "circuitplayground",
+      "name": "Circuit Playground",
+      "description": "Adafruit Circuit Playground Express on-board devices — the NeoPixel ring, buttons, slide switch, motion, light, temperature, sound, touch and speaker — as VM state a device pane draws and drives.",
+      "image": "https://crispstrobe.github.io/extensions/undefined",
+      "by": [
+        "CrispStrobe"
+      ],
+      "tag": [
+        "crispstrobe"
+      ]
+    },
+    {
+      "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/brickwright_tts.js",
+      "id": "brickwrightTTS",
+      "name": "Text to Speech",
+      "description": "On-device speech with no cloud round trip — the Web Speech API, or a local recogniser worker. A drop-in for the stock AWS text2speech extension.",
+      "image": "https://crispstrobe.github.io/extensions/undefined",
+      "by": [
+        "CrispStrobe"
+      ],
+      "tag": [
+        "crispstrobe"
+      ]
+    },
+    {
+      "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/spriteutils.js",
+      "id": "spriteutils",
+      "name": "Sprite Utils",
+      "description": "Distance, angle and velocity helpers between sprites, ported from the MakeCode Arcade Sprite Utils extension.",
+      "image": "https://crispstrobe.github.io/extensions/undefined",
+      "by": [
+        "Joey Wunderlich (arcade-sprite-util)",
+        "Joey Wunderlich",
+        "CrispStrobe"
+      ],
+      "tag": [
+        "crispstrobe"
+      ]
+    },
+    {
+      "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/statusbars.js",
+      "id": "statusbars",
+      "name": "Status Bars",
+      "description": "Health, energy and other bars that follow sprites, ported from the MakeCode Arcade Status Bars extension.",
+      "image": "https://crispstrobe.github.io/extensions/undefined",
+      "by": [
+        "Joey Wunderlich (pxt-status-bar)",
+        "Joey Wunderlich",
+        "CrispStrobe"
+      ],
+      "tag": [
+        "crispstrobe"
+      ]
+    },
+    {
+      "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/carnival.js",
+      "id": "carnival",
+      "name": "Carnival Games",
+      "description": "Countdown and timer games with saved best scores, plus throwable balls with aim and power, ported from the MakeCode Arcade Carnival extension.",
+      "image": "https://crispstrobe.github.io/extensions/undefined",
+      "by": [
+        "Microsoft (arcade-carnival)",
+        "Microsoft Corporation",
+        "CrispStrobe"
+      ],
+      "tag": [
+        "crispstrobe"
+      ]
+    },
+    {
+      "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/settingsblocks.js",
+      "id": "settingsblocks",
+      "name": "Saved Settings",
+      "description": "Save and read named numbers, text and number lists that persist between runs, ported from the MakeCode settings blocks.",
+      "image": "https://crispstrobe.github.io/extensions/undefined",
+      "by": [
+        "Microsoft (pxt-settings-blocks)",
+        "Microsoft Corporation",
+        "CrispStrobe"
+      ],
+      "tag": [
+        "crispstrobe"
+      ]
+    },
+    {
+      "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/neopixel.js",
+      "id": "neopixelstrips",
+      "name": "NeoPixel Strips",
+      "description": "Virtual NeoPixel LED strips drawn on the stage: colours, rainbow, brightness, shift, rotate and ranges, ported from the MakeCode NeoPixel driver.",
+      "image": "https://crispstrobe.github.io/extensions/undefined",
+      "by": [
+        "Microsoft (pxt-neopixel)",
+        "Microsoft Corporation",
+        "CrispStrobe"
+      ],
+      "tag": [
+        "crispstrobe"
+      ]
+    }
+  ]
+}

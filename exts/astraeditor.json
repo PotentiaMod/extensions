@@ -1,0 +1,303 @@
+{
+  "extensions": [
+    {
+      "slug": "https://editors.astras.top/extensions/cyberexplorertools.js",
+      "id": "cyberexplorertoolboxmini",
+      "name": "Cyberexplorer's Toolbox Mini",
+      "description": "",
+      "image": "https://editors.astras.top/extensions/images/cyberexplorertools.png",
+      "by": [
+        "Cyberexplorer"
+      ],
+      "tag": [
+        "astraeditor"
+      ]
+    },
+    {
+      "slug": "https://editors.astras.top/extensions/prohibitedWordsExtension.js",
+      "id": "prohibitedWordsExtension",
+      "name": "XJY's blocked words",
+      "description": "Makes it easier for you to manage blocked words, suitable for chat features",
+      "image": "https://editors.astras.top/extensions/images/prohibitedWordsExtension.png",
+      "by": [
+        "小金鱼"
+      ],
+      "tag": [
+        "astraeditor"
+      ]
+    },
+    {
+      "slug": "https://editors.astras.top/extensions/cyberexplorerfilereader.js",
+      "id": "CyberexplorersFileReader",
+      "name": "Cyberexplorer's File Reader",
+      "description": "Open files and folders, and return contents in specified formats.",
+      "image": "https://editors.astras.top/extensions/images/cyberexplorerfilereader.png",
+      "by": [
+        "Cyberexplorer"
+      ],
+      "tag": [
+        "astraeditor"
+      ]
+    },
+    {
+      "slug": "https://editors.astras.top/extensions/cyberexplorerterminal.js",
+      "id": "cyberTerminal",
+      "name": "Cyberexplorer's Terminal",
+      "description": "Better than the terminal addon!",
+      "image": "https://editors.astras.top/extensions/images/cyberexplorerterminal.png",
+      "by": [
+        "Cyberexplorer"
+      ],
+      "tag": [
+        "astraeditor"
+      ]
+    },
+    {
+      "slug": "https://editors.astras.top/extensions/hashhelper.js",
+      "id": "hashhelper",
+      "name": "哈希助手",
+      "description": "提供一些哈希函数，包括SHA-1、SHA-256、CRC32和HMAC-SHA256，用于数据完整性的验证。",
+      "image": "https://editors.astras.top/extensions/images/hashhelper.png",
+      "by": [
+        "fhy-action"
+      ],
+      "tag": [
+        "astraeditor"
+      ]
+    },
+    {
+      "slug": "https://editors.astras.top/extensions/WinUI3.js",
+      "id": "WinUI3",
+      "name": "类WinUI3弹窗",
+      "description": "弹窗！更好用的弹窗！",
+      "image": "https://editors.astras.top/extensions/images/WinUI3.png",
+      "by": [
+        "E.R.T.J"
+      ],
+      "tag": [
+        "astraeditor"
+      ]
+    },
+    {
+      "slug": "https://editors.astras.top/extensions/textprocessing.js",
+      "id": "textprocessing",
+      "name": "TextProcessing",
+      "description": "Provides a rich set of text processing blocks for advanced text manipulation scenarios: case conversion, search & replace, regex, split/join, statistics, text cleaning, and more.",
+      "image": "https://editors.astras.top/extensions/images/textprocessing.png",
+      "by": [
+        "fhy-action"
+      ],
+      "tag": [
+        "astraeditor"
+      ]
+    },
+    {
+      "slug": "https://editors.astras.top/extensions/ImageProcessor.js",
+      "id": "ImageProcessor",
+      "name": "image processor",
+      "description": "A simple image processing",
+      "image": "https://editors.astras.top/extensions/images/ImageProcessor.png",
+      "by": [
+        "CramYing"
+      ],
+      "tag": [
+        "astraeditor"
+      ]
+    },
+    {
+      "slug": "https://editors.astras.top/extensions/textcheck.js",
+      "id": "textcheck",
+      "name": "Text Check",
+      "description": "This is a text checking extension that provides blocks to check if an input is a valid character/number and whether it contains specified special characters.",
+      "image": "https://editors.astras.top/extensions/images/textcheck.png",
+      "by": [
+        "GALAXY__a"
+      ],
+      "tag": [
+        "astraeditor"
+      ]
+    },
+    {
+      "slug": "https://editors.astras.top/extensions/EsayWindows10Windows11Animations.js",
+      "id": "EsayWindows10Windows11Animations",
+      "name": "Imitating Windows10&11 window pop-up animations",
+      "description": "Let your Scratch OS project have window pop-up animations similar to Windows 10 & 11.",
+      "image": "https://editors.astras.top/extensions/images/EsayWindows10Windows11Animations.png",
+      "by": [
+        "蓝莓是颗果"
+      ],
+      "tag": [
+        "astraeditor"
+      ]
+    },
+    {
+      "slug": "https://editors.astras.top/extensions/SheepToolkit.js",
+      "id": "SheepToolkit",
+      "name": "SheepToolkit",
+      "description": "Some strange blocks.",
+      "image": "https://editors.astras.top/extensions/images/SheepToolkit.png",
+      "by": [
+        "小小羊"
+      ],
+      "tag": [
+        "astraeditor"
+      ]
+    },
+    {
+      "slug": "https://editors.astras.top/extensions/ningqiRepetitiveblock.js",
+      "id": "ningqiRepetitiveblock",
+      "name": "ningqi-Repetitive block",
+      "description": "Let you simplify some repetitive building blocks",
+      "image": "https://editors.astras.top/extensions/images/ningqiRepetitiveblock.png",
+      "by": [
+        "ningqi"
+      ],
+      "tag": [
+        "astraeditor"
+      ]
+    },
+    {
+      "slug": "https://editors.astras.top/extensions/ningqiVariableTool.js",
+      "id": "ningqiVariableTool",
+      "name": "ningqiVariableTool",
+      "description": "Allows you to create new variables within the extension, list",
+      "image": "https://editors.astras.top/extensions/images/ningqiVariableTool.png",
+      "by": [
+        "ningqi"
+      ],
+      "tag": [
+        "astraeditor"
+      ]
+    },
+    {
+      "slug": "https://editors.astras.top/extensions/ningqiSensings.js",
+      "id": "ningqiSensings",
+      "name": "ningqiSensings",
+      "description": "Check for some things that may not be part of the scratchwork",
+      "image": "https://editors.astras.top/extensions/images/ningqiSensings.png",
+      "by": [
+        "ningqi"
+      ],
+      "tag": [
+        "astraeditor"
+      ]
+    },
+    {
+      "slug": "https://editors.astras.top/extensions/ningqiCollect.js",
+      "id": "ningqiCollect",
+      "name": "ningqi Collection1.5",
+      "description": "Collected a bunch of useful and fun things!",
+      "image": "https://editors.astras.top/extensions/images/ningqiCollect.png",
+      "by": [
+        "ningqi"
+      ],
+      "tag": [
+        "astraeditor"
+      ]
+    },
+    {
+      "slug": "https://editors.astras.top/extensions/ningqiMultiSourceExtensions.js",
+      "id": "ningqiMultiSourceExtensions",
+      "name": "Multi-Source Extensions List",
+      "description": "Fetches extension lists from AstraEditor or ningqiCollectCollection repositories, and allows loading extensions from arbitrary URLs.",
+      "image": "https://editors.astras.top/extensions/images/ningqiMultiSourceExtensions.png",
+      "by": [
+        "ningqi"
+      ],
+      "tag": [
+        "astraeditor"
+      ]
+    },
+    {
+      "slug": "https://editors.astras.top/extensions/windowstoast.js",
+      "id": "windowstoast",
+      "name": "Windows toast",
+      "description": "Send Windows Toast notifications with icon, sound and duration settings",
+      "image": "https://editors.astras.top/extensions/images/windowstoast.png",
+      "by": [
+        "DVD"
+      ],
+      "tag": [
+        "astraeditor"
+      ]
+    },
+    {
+      "slug": "https://editors.astras.top/extensions/browserDetector.js",
+      "id": "browserDetector",
+      "name": "Browser Check",
+      "description": "Detects the browser type running the project, supports multiple browser identification",
+      "image": "https://editors.astras.top/extensions/images/browserDetector.png",
+      "by": [
+        "DVD"
+      ],
+      "tag": [
+        "astraeditor"
+      ]
+    },
+    {
+      "slug": "https://editors.astras.top/extensions/betterIframe.js",
+      "id": "betterIframe",
+      "name": "Better Iframe",
+      "description": "Better Iframe framework, containing more features!",
+      "image": "https://editors.astras.top/extensions/images/betterIframe.png",
+      "by": [
+        "fhy-action"
+      ],
+      "tag": [
+        "astraeditor"
+      ]
+    },
+    {
+      "slug": "https://editors.astras.top/extensions/NTcolor.js",
+      "id": "NTcolor",
+      "name": "NTcolor",
+      "description": "URL-Only High-Performance Color Analyzer",
+      "image": "https://editors.astras.top/extensions/images/NTcolor.png",
+      "by": [
+        "NTUN"
+      ],
+      "tag": [
+        "astraeditor"
+      ]
+    },
+    {
+      "slug": "https://editors.astras.top/extensions/lmslogic.js",
+      "id": "lmslogic",
+      "name": "Logic Operations",
+      "description": "Provides various logic gates, boolean operations, and bitwise operations.",
+      "image": "https://editors.astras.top/extensions/images/lmslogic.png",
+      "by": [
+        "fhy-action"
+      ],
+      "tag": [
+        "astraeditor"
+      ]
+    },
+    {
+      "slug": "https://editors.astras.top/extensions/shangcloud.js",
+      "id": "shangcloud",
+      "name": "ShangCloud",
+      "description": "ShangCloud SDK for Scratch",
+      "image": "https://editors.astras.top/extensions/images/shangcloud.png",
+      "by": [
+        "Yearnstudio"
+      ],
+      "tag": [
+        "astraeditor"
+      ]
+    },
+    {
+      "slug": "https://editors.astras.top/extensions/NTeaseMusic.js",
+      "id": "NTeaseMusic",
+      "name": "NTeaseMusic",
+      "description": "Quickly and easily access NetEase Cloud Music for some analysis.",
+      "image": "https://editors.astras.top/extensions/images/NTeaseMusic.png",
+      "by": [
+        "NTawa"
+      ],
+      "tag": [
+        "astraeditor"
+      ]
+    }
+  ]
+}

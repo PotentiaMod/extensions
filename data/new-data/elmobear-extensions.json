@@ -1,0 +1,129 @@
+[
+{
+    "slug": "get/pitchano",
+    "id": "pitchano",
+    "name": "Pitchano",
+    
+    "image": "get/banners/pitchano.svg",
+    "description": "Converts piano note numbers to pitch numbers. May be off by a minor amount.",
+    "by": [{"name": "ElmoBear"}]
+  },
+  {
+    "slug": "get/legacy",
+    "id": "scratchbeta",
+    "name": "Legacy Blocks",
+    
+    
+    "image": "get/banners/legacy.svg",
+    "description": "Recreations of old blocks from early and beta versions of Scratch.",
+    "by": [{"name": "ElmoBear"}]
+  },
+  {
+    "slug": "get/xtra",
+    "id": "ebxtrablocks",
+    "name": "Extra Blocks",
+    
+    
+    "description": "Vanilla-compatible modded custom blocks with fancy menus and inputs.",
+    "by": [{"name": "ElmoBear"}]
+  },
+  {
+    "slug": "get/theme-color",
+    "id": "themecolor",
+    "name": "Theme Color",
+    
+    
+    "description": "Dynamically change your browser theme! Exclusive to PWAs and supported browsers like Vivaldi.",
+    "by": [{"name": "ElmoBear"}]
+  },
+  {
+    "slug": "get/keyremote",
+    "id": "KeyRemoteEB",
+    "name": "Key Remote",
+    
+    
+    "description": "A key detection extension designed specifically for remotes including Bluetooth ones.",
+    "by": [{"name": "ElmoBear"}]
+  },
+  {
+    "slug": "get/clipboardX",
+    "id": "sbxclipboard",
+    "name": "Clipboard",
+    
+    
+    "description": "A ScratchX compatible extension for interacting with the clipboard.",
+    "by": [{"name": "ElmoBear"}]
+  },
+  {
+    "slug": "get/advcostumes",
+    "id": "ebAdvancedCostumes",
+    "name": "Advanced Costumes",
+    
+    
+    "description": "An extension for appending text, shapes, and images to an SVG costume.",
+    "by": [{"name": "ElmoBear"}]
+  },
+  {
+    "slug": "get/webcostume",
+    "id": "ebwebcostume",
+    "name": "HTML Costumes",
+    
+    
+    "description": "An extension for using HTML in an SVG costume.",
+    "by": [{"name": "ElmoBear"}]
+  },
+  {
+    "slug": "get/varray",
+    "id": "ebvarray",
+    "name": "Varray",
+    
+    
+    "description": "An extension for handling variables like lists.",
+    "by": [{"name": "ElmoBear"}]
+  },
+  {
+    "slug": "get/tibasic",
+    "id": "ebTIBASIC",
+    "name": "TI-Basic",
+    
+    
+    "description": "An extension for executing lines of TI-Basic.",
+    "by": [{"name": "ElmoBear"}]
+  },
+  {
+    "slug": "get/varcontrol",
+    "id": "ebultravar",
+    "name": "Variable Control",
+    
+    
+    "description": "Allows for advanced control of variables.",
+    "by": [{"name": "ElmoBear"}]
+  },
+  {
+    "slug": "get/extended",
+    "id": "extended",
+    "name": "Extended",
+    
+    
+    "description": "Various blocks that i've made extendable bc yes.",
+    "by": [{"name": "ElmoBear"}]
+  },
+  {
+    "slug": "get/blocks",
+    "id": "ebblockeditor",
+    "name": "Block Manipulator",
+    
+    
+    "description": "Let's you edit various block properties you normally can't/shouldn't change. Expect bugginess at times.",
+    "by": [{"name": "ElmoBear"}]
+  },
+  {
+    "slug": "get/json5",
+    "id": "ebjosn5",
+    "name": "JSON5",
+    
+    
+    "description": "An extension that let's you turn JSON5 into valid JSON for use with your favourite JSON implementations.",
+    "by": [{"name": "ElmoBear"}]
+  }
+]

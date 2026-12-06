@@ -1,0 +1,212 @@
+{
+  "extensions": [
+    {
+      "slug": "https://capivaramod.github.io/extensions/capivaramod/matrix.js",
+      "id": "matrix",
+      "name": "Matrix",
+      "description": "A Matrix-style text effect for Scratch.",
+      "image": "https://capivaramod.github.io/extensions/images/capivaramod/matrix.png",
+      "by": [
+        "CapivaraMod"
+      ],
+      "tag": [
+        "capivaramod"
+      ]
+    },
+    {
+      "slug": "https://capivaramod.github.io/extensions/capivaramod/minecraftskin.js",
+      "id": "minecraftskin",
+      "name": "Minecraft skin",
+      "description": "An easier way to get Minecraft skins.",
+      "image": "https://capivaramod.github.io/extensions/images/capivaramod/minecraftskin.png",
+      "by": [
+        "CapivaraMod"
+      ],
+      "tag": [
+        "capivaramod"
+      ]
+    },
+    {
+      "slug": "https://capivaramod.github.io/extensions/capivaramod/abreviadornumerico.js",
+      "id": "numberAbbreviator",
+      "name": "Number Abbreviator",
+      "description": "Adds a reporter block that converts large numbers into an abbreviated format (e.g., 10928 -> 10.9k)",
+      "image": "https://capivaramod.github.io/extensions/images/capivaramod/abreviadornumerico.png",
+      "by": [
+        "CapivaraMod"
+      ],
+      "tag": [
+        "capivaramod"
+      ]
+    },
+    {
+      "slug": "https://capivaramod.github.io/extensions/capivaramod/colors.js",
+      "id": "cores",
+      "name": "Colors",
+      "description": "adds color manipulation blocks.",
+      "image": "https://capivaramod.github.io/extensions/images/capivaramod/colors.png",
+      "by": [
+        "CapivaraMod"
+      ],
+      "tag": [
+        "capivaramod"
+      ]
+    },
+    {
+      "slug": "https://capivaramod.github.io/extensions/capivaramod/vector.js",
+      "id": "vector",
+      "name": "Vector",
+      "description": "adds vector blocks.",
+      "image": "https://capivaramod.github.io/extensions/images/capivaramod/vector.png",
+      "by": [
+        "CapivaraMod"
+      ],
+      "tag": [
+        "capivaramod"
+      ]
+    },
+    {
+      "slug": "https://capivaramod.github.io/extensions/capivaramod/movimentacaoextra.js",
+      "id": "movimentacaoextra",
+      "name": "Extra Motion",
+      "description": "adds extra movement blocks.",
+      "image": "https://capivaramod.github.io/extensions/images/capivaramod/movimentacaoextra.png",
+      "by": [
+        "CapivaraMod"
+      ],
+      "tag": [
+        "capivaramod"
+      ]
+    },
+    {
+      "slug": "https://capivaramod.github.io/extensions/capivaramod/poligonos.js",
+      "id": "Polygons",
+      "name": "Polygons",
+      "description": "adds new polygon blocks designed to calculate area and perimeter.",
+      "image": "https://capivaramod.github.io/extensions/images/capivaramod/poligonos.png",
+      "by": [
+        "CapivaraMod"
+      ],
+      "tag": [
+        "capivaramod"
+      ]
+    },
+    {
+      "slug": "https://capivaramod.github.io/extensions/capivaramod/tempo.js",
+      "id": "capivaramodtime",
+      "name": "Capivara Mod Time",
+      "description": "adds new blocks for calculating time and viewing the time.",
+      "image": "https://capivaramod.github.io/extensions/images/capivaramod/tempo.png",
+      "by": [
+        "CapivaraMod"
+      ],
+      "tag": [
+        "capivaramod"
+      ]
+    },
+    {
+      "slug": "https://capivaramod.github.io/extensions/capivaramod/starwarsapi.js",
+      "id": "starwarsapi",
+      "name": "Star Wars API (unofficial)",
+      "description": "offers integration with the Star Wars API (https://swapi.dev/) to fetch information about characters and planets.",
+      "image": "https://capivaramod.github.io/extensions/images/capivaramod/starwarsapi.png",
+      "by": [
+        "CapivaraMod"
+      ],
+      "tag": [
+        "capivaramod"
+      ]
+    },
+    {
+      "slug": "https://capivaramod.github.io/extensions/capivaramod/capturadetela.js",
+      "id": "screenshot",
+      "name": "Screenshot",
+      "description": "adds new blocks to take screenshots of the stage.",
+      "image": "https://capivaramod.github.io/extensions/images/capivaramod/capturadetela.png",
+      "by": [
+        "CapivaraMod"
+      ],
+      "tag": [
+        "capivaramod"
+      ]
+    },
+    {
+      "slug": "https://capivaramod.github.io/extensions/capivaramod/navegador.js",
+      "id": "browser",
+      "name": "Browser",
+      "description": "Adds blocks for interacting with the browser.",
+      "image": "https://capivaramod.github.io/extensions/images/capivaramod/navegador.png",
+      "by": [
+        "CapivaraMod"
+      ],
+      "tag": [
+        "capivaramod"
+      ]
+    },
+    {
+      "slug": "https://capivaramod.github.io/extensions/capivaramod/aparenciaextra.js",
+      "id": "extraappearance",
+      "name": "Extra Appearance",
+      "description": "adds new appearance blocks.",
+      "image": "https://capivaramod.github.io/extensions/images/capivaramod/aparenciaextra.png",
+      "by": [
+        "CapivaraMod"
+      ],
+      "tag": [
+        "capivaramod"
+      ]
+    },
+    {
+      "slug": "https://capivaramod.github.io/extensions/capivaramod/morsecode.js",
+      "id": "morsecode",
+      "name": "Morse Code Translator (modified version)",
+      "description": "Original created by https://github.com/Flappy25.",
+      "image": "https://capivaramod.github.io/extensions/images/capivaramod/morsecode.png",
+      "by": [
+        "Flappy25 (original version), Modified by CapivaraMod"
+      ],
+      "tag": [
+        "capivaramod"
+      ]
+    },
+    {
+      "slug": "https://capivaramod.github.io/extensions/capivaramod/textcomparison.js",
+      "id": "textcomparison",
+      "name": "Text Comparison Extension (modified version)",
+      "description": "Original created by https://github.com/Flappy25.",
+      "image": "https://capivaramod.github.io/extensions/images/capivaramod/textcomparison.png",
+      "by": [
+        "Flappy25 (original version), Modified by CapivaraMod"
+      ],
+      "tag": [
+        "capivaramod"
+      ]
+    },
+    {
+      "slug": "https://capivaramod.github.io/extensions/capivaramod/morsecodesong.js",
+      "id": "morsecodesound",
+      "name": "Morse Code Sound",
+      "description": "play Morse code sounds.",
+      "image": "https://capivaramod.github.io/extensions/images/capivaramod/morsecodesong.png",
+      "by": [
+        "CapivaraMod"
+      ],
+      "tag": [
+        "capivaramod"
+      ]
+    },
+    {
+      "slug": "https://capivaramod.github.io/extensions/capivaramod/capivaramodutilities.js",
+      "id": "capivaramodutilities",
+      "name": "CapivaraMod Utilities",
+      "description": "utility block for CapivaraMod.",
+      "image": "https://capivaramod.github.io/extensions/images/capivaramod/capivaramodutilities.png",
+      "by": [
+        "CapivaraMod"
+      ],
+      "tag": [
+        "capivaramod"
+      ]
+    }
+  ]
+}
