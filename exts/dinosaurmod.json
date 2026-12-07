@@ -1,0 +1,108 @@
+{
+  "extensions": [
+    {
+      "slug": "https://raw.githubusercontent.com/Dinosaurmod/extensions/refs/heads/main/src/extensions/webextension.js",
+      "id": "webextension",
+      "name": "Site Runtime",
+      "description": "A Combined version of multiple extensions: Packager Applications & AdaBrowser",
+      "image": "https://raw.githubusercontent.com/Dinosaurmod/extensions/refs/heads/main/src/undefined",
+      "by": [
+        "MrIncredibleMaker"
+      ],
+      "tag": [
+        "dinosaurmod"
+      ]
+    },
+    {
+      "slug": "https://raw.githubusercontent.com/Dinosaurmod/extensions/refs/heads/main/src/extensions/keys-plus-extension.js",
+      "id": "keys-plus-extension",
+      "name": "Keys+",
+      "description": "Detect more keys when they are pressed or hit and make certain keys typable.",
+      "image": "https://raw.githubusercontent.com/Dinosaurmod/extensions/refs/heads/main/src/icons/keysPlus.png",
+      "by": [
+        "MrIncredibleMaker"
+      ],
+      "tag": [
+        "dinosaurmod"
+      ]
+    },
+    {
+      "slug": "https://raw.githubusercontent.com/Dinosaurmod/extensions/refs/heads/main/src/extensions/github-api.js",
+      "id": "github-api",
+      "name": "GitHub API",
+      "description": "Fetch IDs, Description, etc. from Repositories, Users and Organizations.",
+      "image": "https://raw.githubusercontent.com/Dinosaurmod/extensions/refs/heads/main/src/undefined",
+      "by": [
+        "MrIncredibleMaker"
+      ],
+      "tag": [
+        "dinosaurmod"
+      ]
+    },
+    {
+      "slug": "https://raw.githubusercontent.com/Dinosaurmod/extensions/refs/heads/main/src/extensions/python.js",
+      "id": "python",
+      "name": "Python",
+      "description": "Run your own custom code written in Python using Pyodide!",
+      "image": "https://raw.githubusercontent.com/Dinosaurmod/extensions/refs/heads/main/src/icons/python.png",
+      "by": [
+        "MrIncredibleMaker"
+      ],
+      "tag": [
+        "dinosaurmod"
+      ]
+    },
+    {
+      "slug": "https://raw.githubusercontent.com/Dinosaurmod/extensions/refs/heads/main/src/extensions/lua.js",
+      "id": "lua",
+      "name": "Lua",
+      "description": "Run your own custom code written in Lua using Fengari!",
+      "image": "https://raw.githubusercontent.com/Dinosaurmod/extensions/refs/heads/main/src/icons/lua.png",
+      "by": [
+        "MrIncredibleMaker"
+      ],
+      "tag": [
+        "dinosaurmod"
+      ]
+    },
+    {
+      "slug": "https://raw.githubusercontent.com/Dinosaurmod/extensions/refs/heads/main/src/extensions/typable-tab-character.js",
+      "id": "typable-tab-character",
+      "name": "Typable Tab Key",
+      "description": "This Extension was replaced by the Keys+ Extension. Gives the ability of typing the tab character.",
+      "image": "https://raw.githubusercontent.com/Dinosaurmod/extensions/refs/heads/main/src/undefined",
+      "by": [
+        "MrIncredibleMaker"
+      ],
+      "tag": [
+        "dinosaurmod"
+      ]
+    },
+    {
+      "slug": "https://raw.githubusercontent.com/Dinosaurmod/extensions/refs/heads/main/src/extensions/Useless_Blocks.js",
+      "id": "Useless_Blocks",
+      "name": "Useless Blocks",
+      "description": "No description available.",
+      "image": "https://raw.githubusercontent.com/Dinosaurmod/extensions/refs/heads/main/src/undefined",
+      "by": [
+        "Jambs / jlgri"
+      ],
+      "tag": [
+        "dinosaurmod"
+      ]
+    },
+    {
+      "slug": "https://raw.githubusercontent.com/Dinosaurmod/extensions/refs/heads/main/src/extensions/DOGS.js",
+      "id": "DOGS",
+      "name": "Dogs",
+      "description": "Blocks related to dogs.",
+      "image": "https://raw.githubusercontent.com/Dinosaurmod/extensions/refs/heads/main/src/undefined",
+      "by": [
+        "MrIncredibleMaker"
+      ],
+      "tag": [
+        "dinosaurmod"
+      ]
+    }
+  ]
+}

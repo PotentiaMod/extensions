@@ -1,0 +1,161 @@
+{
+  "extensions": [
+    {
+      "slug": "https://extensions.bilup.org/shangcloud.js",
+      "id": "shangcloud",
+      "name": "ShangCloud",
+      "description": "ShangCloud SDK for Scratch.",
+      "image": "https://extensions.bilup.org/images/shangcloud.png",
+      "by": [
+        "Yearnstudio"
+      ],
+      "tag": [
+        "bilup"
+      ]
+    },
+    {
+      "slug": "https://extensions.bilup.org/colortools.js",
+      "id": "colortools",
+      "name": "Color Toolset",
+      "description": "Tons of color-related tools, meow. you can mix colors, invert them, find complementary colors, convert formats, and more — super useful tools, meow",
+      "image": "https://extensions.bilup.org/images/colortools.svg",
+      "by": [
+        "MR醉诗"
+      ],
+      "tag": [
+        "bilup"
+      ]
+    },
+    {
+      "slug": "https://extensions.bilup.org/easyblock.js",
+      "id": "easyblock",
+      "name": "Easy Block+",
+      "description": "Make creation simpler and more convenient.",
+      "image": "https://extensions.bilup.org/images/easyblock.svg",
+      "by": [
+        "DL_Grass"
+      ],
+      "tag": [
+        "bilup"
+      ]
+    },
+    {
+      "slug": "https://extensions.bilup.org/stringtools.js",
+      "id": "stringtools",
+      "name": "String Tools",
+      "description": "Make handling strings more convenient.",
+      "image": "https://extensions.bilup.org/images/stringtools.svg",
+      "by": [
+        "DL_Grass"
+      ],
+      "tag": [
+        "bilup"
+      ]
+    },
+    {
+      "slug": "https://extensions.bilup.org/approaches.js",
+      "id": "approaches",
+      "name": "Approaches!",
+      "description": "Nonlinear approach functions.",
+      "image": "https://extensions.bilup.org/images/approaches.svg",
+      "by": [
+        "蓝立方Blue3",
+        "DL_Grass"
+      ],
+      "tag": [
+        "bilup"
+      ]
+    },
+    {
+      "slug": "https://extensions.bilup.org/aiblocks.js",
+      "id": "aiblocks",
+      "name": "AI in Blocks",
+      "description": "Create AI instances and interact with them using streaming responses.",
+      "image": "https://extensions.bilup.org/images/aiblocks.svg",
+      "by": [
+        "RyaninCn11"
+      ],
+      "tag": [
+        "bilup"
+      ]
+    },
+    {
+      "slug": "https://extensions.bilup.org/ai.js",
+      "id": "ai",
+      "name": "AI",
+      "description": "Chat with AI in Scratch. Supports OpenAI and Anthropic APIs with streaming responses.",
+      "image": "https://extensions.bilup.org/images/ai.svg",
+      "by": [
+        "Kimos Frontender"
+      ],
+      "tag": [
+        "bilup"
+      ]
+    },
+    {
+      "slug": "https://extensions.bilup.org/lingdongpopup.js",
+      "id": "lingdongpopup",
+      "name": "LingDong Popup",
+      "description": "A better, more concise and efficient popup extension.",
+      "image": "https://extensions.bilup.org/images/lingdongpopup.svg",
+      "by": [
+        "勇敢的菠萝🍍"
+      ],
+      "tag": [
+        "bilup"
+      ]
+    },
+    {
+      "slug": "https://extensions.bilup.org/xiaoboluotoolbox.js",
+      "id": "xiaoboluotoolbox",
+      "name": "Xiaoboluo's ToolBox",
+      "description": "A comprehensive toolbox with list, text, math, and utility blocks for Scratch projects.",
+      "image": "https://extensions.bilup.org/images/xiaoboluotoolbox.svg",
+      "by": [
+        "勇敢的菠萝🍍"
+      ],
+      "tag": [
+        "bilup"
+      ]
+    },
+    {
+      "slug": "https://extensions.bilup.org/leishen.js",
+      "id": "leishen",
+      "name": "Leishen Pro",
+      "description": "Fullscreen post-processing effects: blur, glitch, bloom, presets and custom shaders.",
+      "image": "https://extensions.bilup.org/images/leishen.svg",
+      "by": [
+        "勇敢的菠萝🍍"
+      ],
+      "tag": [
+        "bilup"
+      ]
+    },
+    {
+      "slug": "https://extensions.bilup.org/kmsinputer.js",
+      "id": "kmsinputer",
+      "name": "Inputer",
+      "description": "Input box extension produced by 0.2 Studio.",
+      "image": "https://extensions.bilup.org/images/kmsinputer.png",
+      "by": [
+        "Kimos Frontender"
+      ],
+      "tag": [
+        "bilup"
+      ]
+    },
+    {
+      "slug": "https://extensions.bilup.org/PineSounds.js",
+      "id": "PineSounds",
+      "name": "PineSounds",
+      "description": "An advanced audio engine, providing complex sound control, synthesis, and offline remixing.",
+      "image": "https://extensions.bilup.org/images/PineSounds.svg",
+      "by": [
+        "SharkPool (original), enhanced as \"PineSounds\""
+      ],
+      "tag": [
+        "bilup"
+      ]
+    }
+  ]
+}

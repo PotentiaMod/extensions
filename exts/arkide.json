@@ -1,0 +1,147 @@
+{
+  "extensions": [
+    {
+      "slug": "https://gaiawindwave90.github.io/arkide-extensions/extensions/Ark/arkide-additons.js",
+      "id": "arkide-additons",
+      "name": "ArkIDE additions",
+      "description": "A simple extension that adds some cool new blocks for ArkIDE.",
+      "image": "https://gaiawindwave90.github.io/arkide-extensions/images/Ark/banner.png",
+      "by": [
+        "Ark"
+      ],
+      "tag": [
+        "arkide"
+      ]
+    },
+    {
+      "slug": "https://gaiawindwave90.github.io/arkide-extensions/extensions/Ark/jsonnumberarray.js",
+      "id": "jsonnumberarray",
+      "name": "Json Number Array Operations",
+      "description": "A nice extension that adds useful operation blocks for Json Number Arrays.",
+      "image": "https://gaiawindwave90.github.io/arkide-extensions/images/Ark/jsonant.png",
+      "by": [
+        "Ark"
+      ],
+      "tag": [
+        "arkide"
+      ]
+    },
+    {
+      "slug": "https://gaiawindwave90.github.io/arkide-extensions/extensions/Ark/arkide-console.js",
+      "id": "arkide-console",
+      "name": "ArkIDE Console",
+      "description": "Add a console to your project to log messages, errors, and warnings.",
+      "image": "https://gaiawindwave90.github.io/arkide-extensions/images/Ark/console.png",
+      "by": [
+        "Ark"
+      ],
+      "tag": [
+        "arkide"
+      ]
+    },
+    {
+      "slug": "https://gaiawindwave90.github.io/arkide-extensions/extensions/Ark/timerutils.js",
+      "id": "timerutils",
+      "name": "Timer Utils",
+      "description": "An extension that helps you count down to certain dates without having to do a bunch of math and coding.",
+      "image": "https://gaiawindwave90.github.io/arkide-extensions/images/Ark/timerutils.svg",
+      "by": [
+        "Ark"
+      ],
+      "tag": [
+        "arkide"
+      ]
+    },
+    {
+      "slug": "https://gaiawindwave90.github.io/arkide-extensions/extensions/Ark/store-my-stuff.js",
+      "id": "store-my-stuff",
+      "name": "Store My Stuff",
+      "description": "Another varible storage extension but the server is running on the centeral ArkIDE server instead.",
+      "image": "https://gaiawindwave90.github.io/arkide-extensions/images/Ark/storemystuff.png",
+      "by": [
+        "Ark"
+      ],
+      "tag": [
+        "arkide"
+      ]
+    },
+    {
+      "slug": "https://gaiawindwave90.github.io/arkide-extensions/extensions/Ark/comments.js",
+      "id": "comments1",
+      "name": "Comments",
+      "description": "Adds comment blocks to your project.",
+      "image": "https://gaiawindwave90.github.io/arkide-extensions/images/Ark/comments.png",
+      "by": [
+        "Ark"
+      ],
+      "tag": [
+        "arkide"
+      ]
+    },
+    {
+      "slug": "https://gaiawindwave90.github.io/arkide-extensions/extensions/Askyy/Advanced_keyboard.js",
+      "id": "Advanced_keyboard",
+      "name": "Advanced Keyboard",
+      "description": "Upgraded keyboard input: key combos (2–5 keys), long press detection, WASD direction, key counters, HAT events with edge trigger, and last key tracking..",
+      "image": "https://gaiawindwave90.github.io/arkide-extensions/images/Askyy/keyboard.jpg",
+      "by": [
+        "Askyy"
+      ],
+      "tag": [
+        "arkide"
+      ]
+    },
+    {
+      "slug": "https://gaiawindwave90.github.io/arkide-extensions/extensions/Askyy/Devs_utilities_ex.js",
+      "id": "Devs_utilities_e",
+      "name": "Game Dev Utils",
+      "description": "Essential game dev blocks: FPS counter, delta time, frame count, rectangle collision, LERP, distance & angle calculations, camera follow, snap-to-grid, named timers, and screen wrap.",
+      "image": "https://gaiawindwave90.github.io/arkide-extensions/images/Askyy/game_dev_utils.jpg",
+      "by": [
+        "Askyy"
+      ],
+      "tag": [
+        "arkide"
+      ]
+    },
+    {
+      "slug": "https://gaiawindwave90.github.io/arkide-extensions/extensions/Askyy/Geography_ex.js",
+      "id": "Geography",
+      "name": "Geography",
+      "description": "Country data for 195+ nations: capital, population, region, subregion, currency, timezone, flag URL, languages. Plus live geolocation and IP address lookup.",
+      "image": "https://gaiawindwave90.github.io/arkide-extensions/images/Askyy/geography.jpg",
+      "by": [
+        "Askyy"
+      ],
+      "tag": [
+        "arkide"
+      ]
+    },
+    {
+      "slug": "https://gaiawindwave90.github.io/arkide-extensions/extensions/Askyy/Internet_Device_ex.js",
+      "id": "Askyy/Internet_Device_ex",
+      "name": "Internet & Device",
+      "description": "Read device info directly from the browser: connection status, browser name/version, screen size, CPU cores, memory, orientation, language, battery level and charging state.",
+      "image": "https://gaiawindwave90.github.io/arkide-extensions/images/Askyy/internet_and_device.jpg",
+      "by": [
+        "Askyy"
+      ],
+      "tag": [
+        "arkide"
+      ]
+    },
+    {
+      "slug": "https://gaiawindwave90.github.io/arkide-extensions/extensions/Askyy/Weather_ex.js",
+      "id": "Weather_ex",
+      "name": "Weather",
+      "description": "Real-time weather for 300+ world cities via Open-Meteo: temperature, feels like, humidity, wind speed & direction, weather description, rain/snow detection, and tomorrow's forecast.",
+      "image": "https://gaiawindwave90.github.io/arkide-extensions/images/Askyy/weather.png",
+      "by": [
+        "Askyy"
+      ],
+      "tag": [
+        "arkide"
+      ]
+    }
+  ]
+}

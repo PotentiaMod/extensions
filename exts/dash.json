@@ -1,0 +1,209 @@
+{
+  "extensions": [
+    {
+      "slug": "https://dashblocks.org/extensions/static/extensions/timaaos/YaGames.js",
+      "id": "yagames",
+      "name": "YaGames SDK",
+      "description": "Blocks that initialize and interact with the Yandex Games SDK. Unofficial.",
+      "image": "https://dashblocks.org/extensions/static/images/timaaos/YaGames.svg",
+      "by": [
+        "timaaos",
+        "scratch_craft_2",
+        "Den4ik-12",
+        "DBDev-IT"
+      ],
+      "tag": [
+        "dash"
+      ]
+    },
+    {
+      "slug": "https://dashblocks.org/extensions/static/extensions/damir2809/TelegramBotAPI.js",
+      "id": "TelegramBotAPI",
+      "name": "Telegram Bot API",
+      "description": "Blocks that interact with the Telegram API for bots. Unofficial.",
+      "image": "https://dashblocks.org/extensions/static/images/damir2809/TelegramBotAPI.svg",
+      "by": [
+        "DBDev-IT",
+        "scratch_craft_2",
+        "ttt999",
+        "By-ROlil-CO",
+        "AnonimKing24",
+        "Den4ik-12"
+      ],
+      "tag": [
+        "dash"
+      ]
+    },
+    {
+      "slug": "https://dashblocks.org/extensions/static/extensions/damir2809/DiscordWebhookAPI.js",
+      "id": "DBDevDiscordWebhookAPI",
+      "name": "Discord Webhook API",
+      "description": "Blocks that interact with the Discord Webhook API. Unofficial.",
+      "image": "https://dashblocks.org/extensions/static/undefined",
+      "by": [
+        "DBDev-IT"
+      ],
+      "tag": [
+        "dash"
+      ]
+    },
+    {
+      "slug": "https://dashblocks.org/extensions/static/extensions/Den4ik-12/Pathfinding.js",
+      "id": "Den4ik12Pathfinding",
+      "name": "Pathfinding",
+      "description": "Find paths from one position to another, avoiding obstacles.",
+      "image": "https://dashblocks.org/extensions/static/images/Den4ik-12/Pathfinding.svg",
+      "by": [
+        "Den4ik-12"
+      ],
+      "tag": [
+        "dash"
+      ]
+    },
+    {
+      "slug": "https://dashblocks.org/extensions/static/extensions/Den4ik-12/WheelScroll.js",
+      "id": "Den4ik12WheelScroll",
+      "name": "Wheel Scroll",
+      "description": "Blocks for detecting mouse wheel scrolling.",
+      "image": "https://dashblocks.org/extensions/static/images/Den4ik-12/WheelScroll.svg",
+      "by": [
+        "Den4ik-12"
+      ],
+      "tag": [
+        "dash"
+      ]
+    },
+    {
+      "slug": "https://dashblocks.org/extensions/static/extensions/Den4ik-12/Maps.js",
+      "id": "Den4ik12Maps",
+      "name": "Maps",
+      "description": "Blocks for working with Map, which is more powerful than Object.",
+      "image": "https://dashblocks.org/extensions/static/images/Den4ik-12/Maps.svg",
+      "by": [
+        "Den4ik-12"
+      ],
+      "tag": [
+        "dash"
+      ]
+    },
+    {
+      "slug": "https://dashblocks.org/extensions/static/extensions/Den4ik-12/Targets.js",
+      "id": "Den4ik12Targets",
+      "name": "Targets",
+      "description": "Easily manage your sprites, clones, and their properties.",
+      "image": "https://dashblocks.org/extensions/static/images/Den4ik-12/Targets.svg",
+      "by": [
+        "Den4ik-12"
+      ],
+      "tag": [
+        "dash"
+      ]
+    },
+    {
+      "slug": "https://dashblocks.org/extensions/static/extensions/scratch_craft_2/Modals.js",
+      "id": "htmlalert",
+      "name": "Modals",
+      "description": "Control classic modal windows in browsers!",
+      "image": "https://dashblocks.org/extensions/static/images/scratch_craft_2/Modals.png",
+      "by": [
+        "scratch_craft_2"
+      ],
+      "tag": [
+        "dash"
+      ]
+    },
+    {
+      "slug": "https://dashblocks.org/extensions/static/extensions/scratch_craft_2/MediaRecorder.js",
+      "id": "MediaRecord",
+      "name": "MediaRecorder",
+      "description": "Record your projects directly in Dash!",
+      "image": "https://dashblocks.org/extensions/static/undefined",
+      "by": [
+        "scratch_craft_2"
+      ],
+      "tag": [
+        "dash"
+      ]
+    },
+    {
+      "slug": "https://dashblocks.org/extensions/static/extensions/scratch_craft_2/ArduinoULTIMATE.js",
+      "id": "arduinoUltimate",
+      "name": "Arduino ULTIMATE",
+      "description": "Allows you to control Arduino directly from the browser. Supports digital/analog I/O, PWM, Servo, I2C, basic sensors and devices.",
+      "image": "https://dashblocks.org/extensions/static/undefined",
+      "by": [
+        "scratch_craft_2"
+      ],
+      "tag": [
+        "dash"
+      ]
+    },
+    {
+      "slug": "https://dashblocks.org/extensions/static/extensions/shilenin/Notification.js",
+      "id": "notification",
+      "name": "Notification",
+      "description": "Send notifications with icons.",
+      "image": "https://dashblocks.org/extensions/static/images/shilenin/Notification.svg",
+      "by": [
+        "shilenin"
+      ],
+      "tag": [
+        "dash"
+      ]
+    },
+    {
+      "slug": "https://dashblocks.org/extensions/static/extensions/shilenin/CodeCleaner.js",
+      "id": "ultimateBlockCleaner",
+      "name": "Code Cleaner",
+      "description": "Clean and optimize your code!",
+      "image": "https://dashblocks.org/extensions/static/images/shilenin/logo.svg",
+      "by": [
+        "shilenin"
+      ],
+      "tag": [
+        "dash"
+      ]
+    },
+    {
+      "slug": "https://dashblocks.org/extensions/static/extensions/shaman2016/JavaScriptRunner.js",
+      "id": "shaman2016JavaScriptRunner",
+      "name": "JavaScript Runner",
+      "description": "Run the JavaScript code!",
+      "image": "https://dashblocks.org/extensions/static/images/shaman2016/JavaScriptRunner.svg",
+      "by": [
+        "polzovatel_8787",
+        "DBDev-IT"
+      ],
+      "tag": [
+        "dash"
+      ]
+    },
+    {
+      "slug": "https://dashblocks.org/extensions/static/extensions/shaman2016/DashAPI.js",
+      "id": "DashAPI",
+      "name": "Dash API",
+      "description": "Blocks that interact with the Dash API. Official.",
+      "image": "https://dashblocks.org/extensions/static/undefined",
+      "by": [
+        "polzovatel_8787",
+        "DBDev-IT"
+      ],
+      "tag": [
+        "dash"
+      ]
+    },
+    {
+      "slug": "https://dashblocks.org/extensions/static/extensions/QBacks/AutoSave.js",
+      "id": "qbacksAutosSave",
+      "name": "Auto Save",
+      "description": "Several features for games",
+      "image": "https://dashblocks.org/extensions/static/images/QBacks/AutoSave.svg",
+      "by": [
+        "QBacks"
+      ],
+      "tag": [
+        "dash"
+      ]
+    }
+  ]
+}

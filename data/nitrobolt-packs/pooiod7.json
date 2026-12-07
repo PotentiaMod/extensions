@@ -137,6 +137,19 @@
         }
       ]
     },
+	{
+      "slug": "LocalAI/main",
+      "id": "LocalAI",
+      "name": "LocalAI",
+      "description": "Run your local text AI right in scratch.",
+      "image": "LocalAI/cover.svg",
+      "by": [
+        {
+          "name": "pooiod7",
+          "link": "https://scratch.mit.edu/users/pooiod7/"
+        }
+      ]
+    },
     {
       "slug": "LoaderX/main",
       "id": "LoaderX",

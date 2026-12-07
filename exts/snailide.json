@@ -1,0 +1,121 @@
+{
+  "extensions": [
+    {
+      "slug": "https://snail-ide.js.org/Prompts.js",
+      "id": "Prompts",
+      "name": "Prompts",
+      "description": "Good prompts for PenguinGPT",
+      "image": "https://snail-ide.js.org/Prompts.png",
+      "by": [
+        "LoganCreatez"
+      ],
+      "tag": [
+        "snailide"
+      ]
+    },
+    {
+      "slug": "https://snail-ide.js.org/api.js",
+      "id": "api",
+      "name": "SnailShare API",
+      "description": "Fetch details of projects and users from Snailshare.",
+      "image": "https://snail-ide.js.org/snailideapiext.png",
+      "by": [
+        "BA4X"
+      ],
+      "tag": [
+        "snailide"
+      ]
+    },
+    {
+      "slug": "https://snail-ide.js.org/random_utils.js",
+      "id": "random_utils",
+      "name": "Random Utils",
+      "description": "Random utilites that you may or may not use.",
+      "image": "https://snail-ide.js.org/random.png",
+      "by": [
+        "Unknown"
+      ],
+      "tag": [
+        "snailide"
+      ]
+    },
+    {
+      "slug": "https://snail-ide.js.org/save.js",
+      "id": "save",
+      "name": "Save Data",
+      "description": "Extremely easy way to save data.",
+      "image": "https://snail-ide.js.org/undefined",
+      "by": [
+        "Mr_rudy"
+      ],
+      "tag": [
+        "snailide"
+      ]
+    },
+    {
+      "slug": "https://snail-ide.js.org/grayscale.js",
+      "id": "grayscale",
+      "name": "Grayscale",
+      "description": "Toggle a dramatic grayscale effect on your project.",
+      "image": "https://snail-ide.js.org/grayscale.svg",
+      "by": [
+        "Mr_rudy"
+      ],
+      "tag": [
+        "snailide"
+      ]
+    },
+    {
+      "slug": "https://snail-ide.js.org/iss.js",
+      "id": "iss",
+      "name": "ISS",
+      "description": "Get the latitude and longitude of the International Space Station",
+      "image": "https://snail-ide.js.org/undefined",
+      "by": [
+        "redspacecat"
+      ],
+      "tag": [
+        "snailide"
+      ]
+    },
+    {
+      "slug": "https://snail-ide.js.org/browserandosinfo.js",
+      "id": "browserandosinfo",
+      "name": "Browser & OS Information",
+      "description": "Get information about the user's browser and operating system",
+      "image": "https://snail-ide.js.org/undefined",
+      "by": [
+        "redspacecat"
+      ],
+      "tag": [
+        "snailide"
+      ]
+    },
+    {
+      "slug": "https://snail-ide.js.org/urlinfo.js",
+      "id": "urlinfo",
+      "name": "URL Information",
+      "description": "Get information about the URL",
+      "image": "https://snail-ide.js.org/undefined",
+      "by": [
+        "redspacecat"
+      ],
+      "tag": [
+        "snailide"
+      ]
+    },
+    {
+      "slug": "https://snail-ide.js.org/Time_Utilities.js",
+      "id": "Time_Utilities",
+      "name": "Time Utils",
+      "description": "Simple blocks to handle time.",
+      "image": "https://snail-ide.js.org/time.svg",
+      "by": [
+        "GingerNinjaStickdudeWorld"
+      ],
+      "tag": [
+        "snailide"
+      ]
+    }
+  ]
+}

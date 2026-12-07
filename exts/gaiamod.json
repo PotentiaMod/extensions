@@ -1,0 +1,121 @@
+{
+  "extensions": [
+    {
+      "slug": "https://gaiawindwave90.github.io/gm-extensions/GaiaWindWave90/GaiaBlocks.js",
+      "id": "gaiaBlocks",
+      "name": "Gaia Utilities",
+      "description": "Wonderful utility blocks!",
+      "image": "https://gaiawindwave90.github.io/gm-extensions/images/GaiaWindWave90/GaiaUtilities.png",
+      "by": [
+        "GaiaWindWave90"
+      ],
+      "tag": [
+        "gaiamod"
+      ]
+    },
+    {
+      "slug": "https://gaiawindwave90.github.io/gm-extensions/GaiaWindWave90/GTPPrompts.js",
+      "id": "GPTPrompts",
+      "name": "Prompts",
+      "description": "Prompts made for Gaia AI. Inspired by the prompts extension found in Snail-IDE.",
+      "image": "https://gaiawindwave90.github.io/gm-extensions/images/GaiaWindWave90/prompts.png",
+      "by": [
+        "GaiaWindWave90"
+      ],
+      "tag": [
+        "gaiamod"
+      ]
+    },
+    {
+      "slug": "https://gaiawindwave90.github.io/gm-extensions/GaiaWindWave90/PenguinAttack.js",
+      "id": "penguinAttack",
+      "name": "Penguin Attack!",
+      "description": "Edited version of the Fire in the Hole extension. Original extension by JeremyGamer13.",
+      "image": "https://gaiawindwave90.github.io/gm-extensions/images/GaiaWindWave90/PenguinAttack.png",
+      "by": [
+        "GaiaWindWave90"
+      ],
+      "tag": [
+        "gaiamod"
+      ]
+    },
+    {
+      "slug": "https://gaiawindwave90.github.io/gm-extensions/GaiaWindWave90/GaiaGPT.js",
+      "id": "gaiaGPT",
+      "name": "GaiaGPT",
+      "description": "A GaiaMod modification of logise1123's Pang AI with more prompts.",
+      "image": "https://gaiawindwave90.github.io/gm-extensions/images/GaiaWindWave90/GaiaGPT.png",
+      "by": [
+        "GaiaWindWave90"
+      ],
+      "tag": [
+        "gaiamod"
+      ]
+    },
+    {
+      "slug": "https://gaiawindwave90.github.io/gm-extensions/GaiaWindWave90/Webcamrecorder.js",
+      "id": "Webcamrecorder",
+      "name": "Webcam Recorder",
+      "description": "Records videos straight out of webcam.",
+      "image": "https://gaiawindwave90.github.io/gm-extensions/images/GaiaWindWave90/WebCamThumb.png",
+      "by": [
+        "-SIPC-, with modifications by GaiaWindWave90"
+      ],
+      "tag": [
+        "gaiamod"
+      ]
+    },
+    {
+      "slug": "https://gaiawindwave90.github.io/gm-extensions/GaiaWindWave90/SpinachFacts.js",
+      "id": "ahoySpinach",
+      "name": "Spinach Facts",
+      "description": "An extension about spinach! Based on Gen1x's CATS, MrIncredibleMaker's DOGS and pooiod7's Raccoon Facts extensions.",
+      "image": "https://gaiawindwave90.github.io/gm-extensions/images/GaiaWindWave90/spinach.png",
+      "by": [
+        "GaiaWindWave90"
+      ],
+      "tag": [
+        "gaiamod"
+      ]
+    },
+    {
+      "slug": "https://gaiawindwave90.github.io/gm-extensions/GaiaWindWave90/CocreaFetch.js",
+      "id": "cocreaFetch",
+      "name": "Cocrea Fetch",
+      "description": "Fetches API from Cocrea or Gandi IDE. Original by Fath11.",
+      "image": "https://gaiawindwave90.github.io/gm-extensions/images/GaiaWindWave90/CocreaFetch.png",
+      "by": [
+        "Fath11"
+      ],
+      "tag": [
+        "gaiamod"
+      ]
+    },
+    {
+      "slug": "https://gaiawindwave90.github.io/gm-extensions/GaiaWindWave90/DingDongDitch.js",
+      "id": "dingDongDitch",
+      "name": "Ding Dong Ditch",
+      "description": "Something I did for fun.",
+      "image": "https://gaiawindwave90.github.io/gm-extensions/images/GaiaWindWave90/DingDongDitch.svg",
+      "by": [
+        "GaiaWindWave90"
+      ],
+      "tag": [
+        "gaiamod"
+      ]
+    },
+    {
+      "slug": "https://gaiawindwave90.github.io/gm-extensions/GaiaWindWave90/PonySpawner.js",
+      "id": "ponyspawn",
+      "name": "Pony Spawner",
+      "description": "Spawn characters from MLP:FIM for fun!",
+      "image": "https://gaiawindwave90.github.io/gm-extensions/undefined",
+      "by": [
+        "GaiaWindWave90"
+      ],
+      "tag": [
+        "gaiamod"
+      ]
+    }
+  ]
+}

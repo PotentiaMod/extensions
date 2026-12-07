@@ -1,0 +1,82 @@
+{
+  "extensions": [
+    {
+      "slug": "https://electramod-extensions-gallery.vercel.app/extensions/Aness6040/debuggerconsole.js",
+      "id": "debuggerconsole",
+      "name": "Debugger Console",
+      "description": "Based on Turbowarp CN's Debugger by NOname",
+      "image": "https://electramod-extensions-gallery.vercel.app/images/Aness6040/debuggerconsole.svg",
+      "by": [
+        "Aness6040"
+      ],
+      "tag": [
+        "electramod"
+      ]
+    },
+    {
+      "slug": "https://electramod-extensions-gallery.vercel.app/extensions/Aness6040/lazymultilines.js",
+      "id": "lazymultilines",
+      "name": "Lazy Multi-lines",
+      "description": "A handy extension for JavaScript Extension or to create your own text file!",
+      "image": "https://electramod-extensions-gallery.vercel.app/images/Aness6040/lazymultilines.svg",
+      "by": [
+        "Aness6040"
+      ],
+      "tag": [
+        "electramod"
+      ]
+    },
+    {
+      "slug": "https://electramod-extensions-gallery.vercel.app/extensions/julmik6478/julmik_utilities.js",
+      "id": "julmik_utilities",
+      "name": "Jul Mik Utilities",
+      "description": "An Extension of Blocks Utilities by Jul Mik (V1 and V2 when named Jul Mik Blocks with Turbobuilder) and helped by Aness6040 (Actual v3)",
+      "image": "https://electramod-extensions-gallery.vercel.app/images/julmik6478/julmik_utilities.svg",
+      "by": [
+        "julmik6478"
+      ],
+      "tag": [
+        "electramod"
+      ]
+    },
+    {
+      "slug": "https://electramod-extensions-gallery.vercel.app/extensions/Aness6040/electraapi.js",
+      "id": "electraapi",
+      "name": "ElectraAPI",
+      "description": "Based on Pang API for ElectraMod.",
+      "image": "https://electramod-extensions-gallery.vercel.app/images/Aness6040/electraapi.svg",
+      "by": [
+        "Aness6040"
+      ],
+      "tag": [
+        "electramod"
+      ]
+    },
+    {
+      "slug": "https://electramod-extensions-gallery.vercel.app/extensions/MubiLop/electragpt.js",
+      "id": "electragpt",
+      "name": "ElectraGPT",
+      "description": "ElectraMod modification of PenguinGPT! Adds more prompts like Mishael or Slixbot!\nElectraGPT banner by Aness6040",
+      "image": "https://electramod-extensions-gallery.vercel.app/images/MubiLop/electragpt.png",
+      "by": [
+        "cicerorph"
+      ],
+      "tag": [
+        "electramod"
+      ]
+    },
+    {
+      "slug": "https://electramod-extensions-gallery.vercel.app/extensions/Aness6040/md2html.js",
+      "id": "md2html",
+      "name": "Markdown to HTML",
+      "description": "Converts Markdown to HTML code.",
+      "image": "https://electramod-extensions-gallery.vercel.app/images/Aness6040/md2html.png",
+      "by": [
+        "Aness6040"
+      ],
+      "tag": [
+        "electramod"
+      ]
+    }
+  ]
+}
