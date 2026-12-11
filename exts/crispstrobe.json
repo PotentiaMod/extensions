@@ -11,7 +11,8 @@
       ],
       "tag": [
         "crispstrobe"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
     },
     {
       "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/ev3_lms_transpile.js",
@@ -24,7 +25,8 @@
       ],
       "tag": [
         "crispstrobe"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
     },
     {
       "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/legoboost_universal.js",
@@ -37,7 +39,8 @@
       ],
       "tag": [
         "crispstrobe"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
     },
     {
       "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/legonxt_transpile_universal.js",
@@ -50,7 +53,8 @@
       ],
       "tag": [
         "crispstrobe"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
     },
     {
       "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/legospike_turbowarp_transpile.js",
@@ -63,7 +67,8 @@
       ],
       "tag": [
         "crispstrobe"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
     },
     {
       "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/lego_poweredup.js",
@@ -76,7 +81,8 @@
       ],
       "tag": [
         "crispstrobe"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
     },
     {
       "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/lego_wedo2_universal.js",
@@ -89,7 +95,8 @@
       ],
       "tag": [
         "crispstrobe"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
     },
     {
       "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/legospikeprime_btc_scratchlink.js",
@@ -102,7 +109,8 @@
       ],
       "tag": [
         "crispstrobe"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
     },
     {
       "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/legospike_ble.js",
@@ -115,7 +123,8 @@
       ],
       "tag": [
         "crispstrobe"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
     },
     {
       "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/legospike_bridge.js",
@@ -128,7 +137,8 @@
       ],
       "tag": [
         "crispstrobe"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
     },
     {
       "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/legospikeprime_ble.js",
@@ -141,7 +151,8 @@
       ],
       "tag": [
         "crispstrobe"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
     },
     {
       "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/ev3_universal.js",
@@ -154,7 +165,8 @@
       ],
       "tag": [
         "crispstrobe"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
     },
     {
       "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/ev3_direct.js",
@@ -167,7 +179,8 @@
       ],
       "tag": [
         "crispstrobe"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
     },
     {
       "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/circuitcubes.js",
@@ -180,7 +193,8 @@
       ],
       "tag": [
         "crispstrobe"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
     },
     {
       "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/arrays.js",
@@ -193,7 +207,8 @@
       ],
       "tag": [
         "crispstrobe"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
     },
     {
       "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/circuit.js",
@@ -206,7 +221,8 @@
       ],
       "tag": [
         "crispstrobe"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
     },
     {
       "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/csp.js",
@@ -219,7 +235,8 @@
       ],
       "tag": [
         "crispstrobe"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
     },
     {
       "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/ledcube.js",
@@ -232,7 +249,8 @@
       ],
       "tag": [
         "crispstrobe"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
     },
     {
       "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/gamepad.js",
@@ -245,7 +263,8 @@
       ],
       "tag": [
         "crispstrobe"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
     },
     {
       "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/planetemaths.js",
@@ -258,7 +277,8 @@
       ],
       "tag": [
         "crispstrobe"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
     },
     {
       "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/stc12live.js",
@@ -271,7 +291,8 @@
       ],
       "tag": [
         "crispstrobe"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
     },
     {
       "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/bitops.js",
@@ -284,7 +305,8 @@
       ],
       "tag": [
         "crispstrobe"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
     },
     {
       "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/devices.js",
@@ -297,7 +319,8 @@
       ],
       "tag": [
         "crispstrobe"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
     },
     {
       "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/microbitplus.js",
@@ -310,7 +333,8 @@
       ],
       "tag": [
         "crispstrobe"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
     },
     {
       "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/circuitplayground.js",
@@ -323,7 +347,8 @@
       ],
       "tag": [
         "crispstrobe"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
     },
     {
       "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/brickwright_tts.js",
@@ -336,7 +361,8 @@
       ],
       "tag": [
         "crispstrobe"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
     },
     {
       "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/spriteutils.js",
@@ -351,7 +377,8 @@
       ],
       "tag": [
         "crispstrobe"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
     },
     {
       "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/statusbars.js",
@@ -366,7 +393,8 @@
       ],
       "tag": [
         "crispstrobe"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
     },
     {
       "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/carnival.js",
@@ -381,7 +409,8 @@
       ],
       "tag": [
         "crispstrobe"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
     },
     {
       "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/settingsblocks.js",
@@ -396,7 +425,8 @@
       ],
       "tag": [
         "crispstrobe"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
     },
     {
       "slug": "https://crispstrobe.github.io/extensions/CrispStrobe/neopixel.js",
@@ -411,7 +441,8 @@
       ],
       "tag": [
         "crispstrobe"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/placeholder.svg"
     }
   ]
 }

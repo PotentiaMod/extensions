@@ -11,7 +11,8 @@
       ],
       "tag": [
         "cattymod"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/cattymod.svg"
     },
     {
       "slug": "https://cattymod.app/extensions/python.js",
@@ -24,7 +25,8 @@
       ],
       "tag": [
         "cattymod"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/cattymod.svg"
     },
     {
       "slug": "https://cattymod.app/extensions/javascript.js",
@@ -37,7 +39,8 @@
       ],
       "tag": [
         "cattymod"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/cattymod.svg"
     },
     {
       "slug": "https://cattymod.app/extensions/dangoai.js",
@@ -50,7 +53,8 @@
       ],
       "tag": [
         "cattymod"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/cattymod.svg"
     },
     {
       "slug": "https://cattymod.app/extensions/stt.js",
@@ -63,7 +67,8 @@
       ],
       "tag": [
         "cattymod"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/cattymod.svg"
     },
     {
       "slug": "https://cattymod.app/extensions/dangoaudio.js",
@@ -76,7 +81,8 @@
       ],
       "tag": [
         "cattymod"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/cattymod.svg"
     },
     {
       "slug": "https://cattymod.app/extensions/captcha.js",
@@ -89,7 +95,8 @@
       ],
       "tag": [
         "cattymod"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/cattymod.svg"
     }
   ]
 }

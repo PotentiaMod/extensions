@@ -11,7 +11,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/featured/Canvas.js",
@@ -24,7 +25,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/featured/Databases.js",
@@ -37,7 +39,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/featured/DiscordBot.js",
@@ -50,7 +53,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/featured/EvalPlus.js",
@@ -63,7 +67,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/featured/Github.js",
@@ -76,7 +81,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/featured/HTMLInputs.js",
@@ -89,7 +95,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/featured/Iframe+.js",
@@ -102,7 +109,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/featured/IndexedDB.js",
@@ -115,7 +123,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/featured/KeyHistory.js",
@@ -128,7 +137,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/featured/MediaUtils.js",
@@ -141,7 +151,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/featured/Mist's Utils.js",
@@ -154,7 +165,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/featured/MistFetch.js",
@@ -167,7 +179,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/featured/OASM.js",
@@ -180,7 +193,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/featured/OriginChats.js",
@@ -193,7 +207,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/featured/Persistent File System.js",
@@ -206,7 +221,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/featured/Python.js",
@@ -219,7 +235,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/featured/RDF.js",
@@ -232,7 +249,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/featured/roturVoice.js",
@@ -245,7 +263,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/featured/Shaders.js",
@@ -258,7 +277,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/featured/Timing.js",
@@ -271,7 +291,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/featured/Virtual File System.js",
@@ -284,7 +305,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/featured/WebsocketPlus.js",
@@ -297,7 +319,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/files/Camera.js",
@@ -310,7 +333,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/files/Cloudlink4_Improved.js",
@@ -323,7 +347,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/files/Compiled Comments.js",
@@ -336,7 +361,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/files/ExportSpriteDataURI.js",
@@ -349,7 +375,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/files/Fast_List_Set.js",
@@ -362,7 +389,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/files/Faster Blur Uri.js",
@@ -375,7 +403,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/files/Faster Blur Uri Legacy.js",
@@ -388,7 +417,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/files/Faster Blur Uri Legacy 2.js",
@@ -401,7 +431,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/files/FastObject.js",
@@ -414,7 +445,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/files/InputManager.js",
@@ -427,7 +459,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/files/KeyHistory Legacy.js",
@@ -440,7 +473,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/files/LowLevelSkins.js",
@@ -453,7 +487,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/files/Microphone Stream.js",
@@ -466,7 +501,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/files/originOSL.js",
@@ -479,7 +515,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/files/Random.js",
@@ -492,7 +529,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/files/roturVoice Advanced.js",
@@ -505,7 +543,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/files/SoundUtils.js",
@@ -518,7 +557,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/files/Tables.js",
@@ -531,7 +571,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/files/TabUtils.js",
@@ -544,7 +585,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/files/URI Utilities.js",
@@ -557,7 +599,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/files/USB.js",
@@ -570,7 +613,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     },
     {
       "slug": "https://extensions.mistium.com/files/xml.js",
@@ -583,7 +627,8 @@
       ],
       "tag": [
         "mistium"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/mistwarp.svg"
     }
   ]
 }

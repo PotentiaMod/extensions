@@ -11,7 +11,8 @@
       ],
       "tag": [
         "snailide"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/snailide.svg"
     },
     {
       "slug": "https://snail-ide.js.org/api.js",
@@ -24,7 +25,8 @@
       ],
       "tag": [
         "snailide"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/snailide.svg"
     },
     {
       "slug": "https://snail-ide.js.org/random_utils.js",
@@ -37,7 +39,8 @@
       ],
       "tag": [
         "snailide"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/snailide.svg"
     },
     {
       "slug": "https://snail-ide.js.org/save.js",
@@ -50,7 +53,8 @@
       ],
       "tag": [
         "snailide"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/snailide.svg"
     },
     {
       "slug": "https://snail-ide.js.org/grayscale.js",
@@ -63,7 +67,8 @@
       ],
       "tag": [
         "snailide"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/snailide.svg"
     },
     {
       "slug": "https://snail-ide.js.org/iss.js",
@@ -76,7 +81,8 @@
       ],
       "tag": [
         "snailide"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/snailide.svg"
     },
     {
       "slug": "https://snail-ide.js.org/browserandosinfo.js",
@@ -89,7 +95,8 @@
       ],
       "tag": [
         "snailide"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/snailide.svg"
     },
     {
       "slug": "https://snail-ide.js.org/urlinfo.js",
@@ -102,7 +109,8 @@
       ],
       "tag": [
         "snailide"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/snailide.svg"
     },
     {
       "slug": "https://snail-ide.js.org/Time_Utilities.js",
@@ -115,7 +123,8 @@
       ],
       "tag": [
         "snailide"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/snailide.svg"
     }
   ]
 }

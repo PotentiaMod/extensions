@@ -23,6 +23,7 @@ const officialLibrary = {
             ...(ext.by || [])
         ].map(credit => credit.name),
 		tag: ['turbowarp'],
+		icon: 'https://potentiamod.github.io/extensions/img/icons/turbowarp.svg',
     })),
 };
 
@@ -47,6 +48,7 @@ const penguinLibrary = {
             ...(ext.by || [])
         ].map(credit => credit.name),
 		tag: ['penguinmod'],
+		icon: 'https://potentiamod.github.io/extensions/img/icons/penguinmod.svg',
     })),
 };
 
@@ -71,6 +73,7 @@ const sharkLibrary = {
             ...(ext.by || [])
         ].map(credit => credit.name),
 		tag: ['sharkpool'],
+		icon: 'https://potentiamod.github.io/extensions/img/icons/sharkpool.svg',
     })),
 };
 
@@ -95,6 +98,7 @@ const arkLibrary = {
             ...(ext.by || [])
         ].map(credit => credit.name),
 	  tag: ['arkide'],
+	  icon: 'https://potentiamod.github.io/extensions/img/icons/arkide.png',
     })),
 };
 
@@ -120,6 +124,7 @@ const snailLibrary = {
             ...(ext.by || [])
         ].map(credit => credit.name),
 	  tag: ['snailide'],
+	  icon: 'https://potentiamod.github.io/extensions/img/icons/snailide.svg',
     })),
 };
 
@@ -145,6 +150,7 @@ const dinoLibrary = {
             ...(ext.by || [])
         ].map(credit => credit.name),
 	  tag: ['dinosaurmod'],
+	  icon: 'https://potentiamod.github.io/extensions/img/icons/dinosaurmod.svg',
     })),
 };
 
@@ -170,6 +176,7 @@ const electraLibrary = {
             ...(ext.by || [])
         ].map(credit => credit.name),
 	  tag: ['electramod'],
+	  icon: 'https://potentiamod.github.io/extensions/img/icons/electramod.svg',
     })),
 };
 
@@ -195,6 +202,7 @@ const gaiaLibrary = {
             ...(ext.by || [])
         ].map(credit => credit.name),
 	  tag: ['gaiamod'],
+	  icon: 'https://potentiamod.github.io/extensions/img/icons/gaiamod.png',
     })),
 };
 
@@ -220,6 +228,7 @@ const potentiaLibrary = {
             ...(ext.by || [])
         ].map(credit => credit.name),
 	  tag: ['potentiamod'],
+	  icon: 'https://potentiamod.github.io/extensions/img/icons/potentiamod.svg',
     })),
 };
 
@@ -245,6 +254,7 @@ const dashLibrary = {
             ...(ext.by || [])
         ].map(credit => credit.name),
 	  tag: ['dash'],
+	  icon: 'https://potentiamod.github.io/extensions/img/icons/dashblocks.svg',
     })),
 };
 
@@ -270,6 +280,7 @@ const mistLibrary = {
             ...(ext.by || [])
         ].map(credit => credit.name),
 	  tag: ['mistium'],
+	  icon: 'https://potentiamod.github.io/extensions/img/icons/mistwarp.svg',
     })),
 };
 
@@ -295,6 +306,7 @@ const astraLibrary = {
             ...(ext.by || [])
         ].map(credit => credit.name),
 		tag: ['astraeditor'],
+		icon: 'https://potentiamod.github.io/extensions/img/icons/astraeditor.png',
     })),
 };
 
@@ -319,6 +331,7 @@ const bilupLibrary = {
             ...(ext.by || [])
         ].map(credit => credit.name),
 		tag: ['bilup'],
+		icon: 'https://potentiamod.github.io/extensions/img/icons/bilup.svg',
     })),
 };
 
@@ -343,6 +356,7 @@ const cattyLibrary = {
             ...(ext.by || [])
         ].map(credit => credit.name),
 		tag: ['cattymod'],
+		icon: 'https://potentiamod.github.io/extensions/img/icons/cattymod.svg',
     })),
 };
 
@@ -367,6 +381,7 @@ const capivaraLibrary = {
             ...(ext.by || [])
         ].map(credit => credit.name),
 		tag: ['capivaramod'],
+		icon: 'https://capivaramod.github.io/favicon.ico',
     })),
 };
 
@@ -391,6 +406,7 @@ const brickLibrary = {
             ...(ext.by || [])
         ].map(credit => credit.name),
 	  tag: ['crispstrobe'],
+	  icon: 'https://potentiamod.github.io/extensions/img/icons/placeholder.svg',
     })),
 };
 

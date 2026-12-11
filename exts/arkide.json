@@ -11,7 +11,8 @@
       ],
       "tag": [
         "arkide"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/arkide.png"
     },
     {
       "slug": "https://gaiawindwave90.github.io/arkide-extensions/extensions/Ark/jsonnumberarray.js",
@@ -24,7 +25,8 @@
       ],
       "tag": [
         "arkide"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/arkide.png"
     },
     {
       "slug": "https://gaiawindwave90.github.io/arkide-extensions/extensions/Ark/arkide-console.js",
@@ -37,7 +39,8 @@
       ],
       "tag": [
         "arkide"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/arkide.png"
     },
     {
       "slug": "https://gaiawindwave90.github.io/arkide-extensions/extensions/Ark/timerutils.js",
@@ -50,7 +53,8 @@
       ],
       "tag": [
         "arkide"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/arkide.png"
     },
     {
       "slug": "https://gaiawindwave90.github.io/arkide-extensions/extensions/Ark/store-my-stuff.js",
@@ -63,7 +67,8 @@
       ],
       "tag": [
         "arkide"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/arkide.png"
     },
     {
       "slug": "https://gaiawindwave90.github.io/arkide-extensions/extensions/Ark/comments.js",
@@ -76,7 +81,8 @@
       ],
       "tag": [
         "arkide"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/arkide.png"
     },
     {
       "slug": "https://gaiawindwave90.github.io/arkide-extensions/extensions/Askyy/Advanced_keyboard.js",
@@ -89,7 +95,8 @@
       ],
       "tag": [
         "arkide"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/arkide.png"
     },
     {
       "slug": "https://gaiawindwave90.github.io/arkide-extensions/extensions/Askyy/Devs_utilities_ex.js",
@@ -102,7 +109,8 @@
       ],
       "tag": [
         "arkide"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/arkide.png"
     },
     {
       "slug": "https://gaiawindwave90.github.io/arkide-extensions/extensions/Askyy/Geography_ex.js",
@@ -115,7 +123,8 @@
       ],
       "tag": [
         "arkide"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/arkide.png"
     },
     {
       "slug": "https://gaiawindwave90.github.io/arkide-extensions/extensions/Askyy/Internet_Device_ex.js",
@@ -128,7 +137,8 @@
       ],
       "tag": [
         "arkide"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/arkide.png"
     },
     {
       "slug": "https://gaiawindwave90.github.io/arkide-extensions/extensions/Askyy/Weather_ex.js",
@@ -141,7 +151,8 @@
       ],
       "tag": [
         "arkide"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/arkide.png"
     }
   ]
 }

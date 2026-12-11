@@ -12,7 +12,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/lab/face-sensing.js",
@@ -25,7 +26,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/lab/video-sprites.js",
@@ -38,7 +40,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/stretch.js",
@@ -52,7 +55,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/gamepad.js",
@@ -65,7 +69,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/box2d.js",
@@ -78,7 +83,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/files.js",
@@ -91,7 +97,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/pointerlock.js",
@@ -104,7 +111,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/cursor.js",
@@ -118,7 +126,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/runtime-options.js",
@@ -131,7 +140,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/fetch.js",
@@ -144,7 +154,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/text.js",
@@ -159,7 +170,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/local-storage.js",
@@ -173,7 +185,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/true-fantom/base.js",
@@ -186,7 +199,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/bitwise.js",
@@ -199,7 +213,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/Skyhigh173/bigint.js",
@@ -212,7 +227,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/utilities.js",
@@ -225,7 +241,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/Lily/Video.js",
@@ -240,7 +257,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/iframe.js",
@@ -253,7 +271,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/Clay/htmlEncode.js",
@@ -266,7 +285,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/Xeltalliv/clippingblending.js",
@@ -279,7 +299,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/clipboard.js",
@@ -294,7 +315,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/obviousAlexC/penPlus.js",
@@ -308,7 +330,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/penplus.js",
@@ -321,7 +344,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/Xeltalliv/simple3D.js",
@@ -334,7 +358,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/Lily/Skins.js",
@@ -347,7 +372,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/obviousAlexC/SensingPlus.js",
@@ -360,7 +386,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/CubesterYT/KeySimulation.js",
@@ -373,7 +400,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/Lily/ClonesPlus.js",
@@ -386,7 +414,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/Lily/LooksPlus.js",
@@ -399,7 +428,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/Lily/MoreEvents.js",
@@ -412,7 +442,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/SharkPool/Messages-Plus.js",
@@ -425,7 +456,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/Lily/ListTools.js",
@@ -438,7 +470,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/veggiecan/mobilekeyboard.js",
@@ -451,7 +484,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/NexusKitten/moremotion.js",
@@ -464,7 +498,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/CubesterYT/WindowControls.js",
@@ -478,7 +513,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/veggiecan/browserfullscreen.js",
@@ -491,7 +527,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/shreder95ua/resolution.js",
@@ -504,7 +541,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/XmerOriginals/closecontrol.js",
@@ -517,7 +555,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/navigator.js",
@@ -530,7 +569,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/battery.js",
@@ -543,7 +583,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/PwLDev/vibration.js",
@@ -556,7 +597,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/TheShovel/CustomStyles.js",
@@ -569,7 +611,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/TheShovel/ColorPicker.js",
@@ -582,7 +625,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/NexusKitten/controlcontrols.js",
@@ -595,7 +639,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/mdwalters/notifications.js",
@@ -608,7 +653,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/XeroName/Deltatime.js",
@@ -621,7 +667,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/ar.js",
@@ -634,7 +681,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/encoding.js",
@@ -647,7 +695,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/SharkPool/Tune-Shark-V3.js",
@@ -660,7 +709,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/Lily/SoundExpanded.js",
@@ -673,7 +723,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/Lily/TempVariables2.js",
@@ -687,7 +738,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/Lily/MoreTimers.js",
@@ -700,7 +752,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/clouddata-ping.js",
@@ -714,7 +767,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/cloudlink.js",
@@ -727,7 +781,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/true-fantom/network.js",
@@ -740,7 +795,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/true-fantom/math.js",
@@ -753,7 +809,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/true-fantom/regexp.js",
@@ -766,7 +823,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/true-fantom/couplers.js",
@@ -779,7 +837,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/SamuelLouf/Geolocation.js",
@@ -792,7 +851,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/DogeisCut/FormatNumbers.js",
@@ -805,7 +865,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/Lily/AllMenus.js",
@@ -818,7 +879,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/Lily/HackedBlocks.js",
@@ -832,7 +894,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/Lily/Cast.js",
@@ -845,7 +908,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/-SIPC-/time.js",
@@ -859,7 +923,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/-SIPC-/consoles.js",
@@ -872,7 +937,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/ZXMushroom63/searchApi.js",
@@ -885,7 +951,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/TheShovel/ShovelUtils.js",
@@ -899,7 +966,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/Lily/Assets.js",
@@ -913,7 +981,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/SharkPool/Font-Manager.js",
@@ -927,7 +996,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/DNin/wake-lock.js",
@@ -940,7 +1010,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/Skyhigh173/json.js",
@@ -954,7 +1025,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/mbw/xml.js",
@@ -967,7 +1039,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/numerical-encoding-2.js",
@@ -980,7 +1053,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/cs2627883/numericalencoding.js",
@@ -993,7 +1067,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/SharkPool/Camera.js",
@@ -1006,7 +1081,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/DT/cameracontrols.js",
@@ -1019,7 +1095,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/TheShovel/CanvasEffects.js",
@@ -1033,7 +1110,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/Longboost/color_channels.js",
@@ -1046,7 +1124,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/CST1229/zip.js",
@@ -1059,7 +1138,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/CST1229/images.js",
@@ -1072,7 +1152,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/TheShovel/LZ-String.js",
@@ -1085,7 +1166,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/0832/rxFS2.js",
@@ -1098,7 +1180,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/NexusKitten/sgrab.js",
@@ -1111,7 +1194,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/NOname-awa/graphics2d.js",
@@ -1124,7 +1208,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/NOname-awa/more-comparisons.js",
@@ -1137,7 +1222,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/JeremyGamer13/tween.js",
@@ -1151,7 +1237,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/rixxyx.js",
@@ -1164,7 +1251,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/Lily/lmsutils.js",
@@ -1177,7 +1265,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/qxsck/data-analysis.js",
@@ -1190,7 +1279,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/qxsck/var-and-list.js",
@@ -1203,7 +1293,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/vercte/dictionaries.js",
@@ -1216,7 +1307,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/godslayerakp/http.js",
@@ -1229,7 +1321,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/godslayerakp/ws.js",
@@ -1242,7 +1335,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/CubesterYT/Webhooks.js",
@@ -1255,7 +1349,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/Lily/CommentBlocks.js",
@@ -1268,7 +1363,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/veggiecan/LongmanDictionary.js",
@@ -1281,7 +1377,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/Alestore/nfcwarp.js",
@@ -1294,7 +1391,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/NishiOwO/dectalk.js",
@@ -1307,7 +1405,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/steamworks.js",
@@ -1320,7 +1419,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/itchio.js",
@@ -1333,7 +1433,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/gamejolt.js",
@@ -1346,7 +1447,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/obviousAlexC/newgroundsIO.js",
@@ -1359,7 +1461,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     },
     {
       "slug": "https://extensions.turbowarp.org/Lily/McUtils.js",
@@ -1372,7 +1475,8 @@
       ],
       "tag": [
         "turbowarp"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/turbowarp.svg"
     }
   ]
 }

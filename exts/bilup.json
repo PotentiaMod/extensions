@@ -11,7 +11,8 @@
       ],
       "tag": [
         "bilup"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/bilup.svg"
     },
     {
       "slug": "https://extensions.bilup.org/colortools.js",
@@ -24,7 +25,8 @@
       ],
       "tag": [
         "bilup"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/bilup.svg"
     },
     {
       "slug": "https://extensions.bilup.org/easyblock.js",
@@ -37,7 +39,8 @@
       ],
       "tag": [
         "bilup"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/bilup.svg"
     },
     {
       "slug": "https://extensions.bilup.org/stringtools.js",
@@ -50,7 +53,8 @@
       ],
       "tag": [
         "bilup"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/bilup.svg"
     },
     {
       "slug": "https://extensions.bilup.org/approaches.js",
@@ -64,7 +68,8 @@
       ],
       "tag": [
         "bilup"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/bilup.svg"
     },
     {
       "slug": "https://extensions.bilup.org/aiblocks.js",
@@ -77,7 +82,8 @@
       ],
       "tag": [
         "bilup"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/bilup.svg"
     },
     {
       "slug": "https://extensions.bilup.org/ai.js",
@@ -90,7 +96,8 @@
       ],
       "tag": [
         "bilup"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/bilup.svg"
     },
     {
       "slug": "https://extensions.bilup.org/lingdongpopup.js",
@@ -103,7 +110,8 @@
       ],
       "tag": [
         "bilup"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/bilup.svg"
     },
     {
       "slug": "https://extensions.bilup.org/xiaoboluotoolbox.js",
@@ -116,7 +124,8 @@
       ],
       "tag": [
         "bilup"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/bilup.svg"
     },
     {
       "slug": "https://extensions.bilup.org/leishen.js",
@@ -129,7 +138,8 @@
       ],
       "tag": [
         "bilup"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/bilup.svg"
     },
     {
       "slug": "https://extensions.bilup.org/kmsinputer.js",
@@ -142,7 +152,8 @@
       ],
       "tag": [
         "bilup"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/bilup.svg"
     },
     {
       "slug": "https://extensions.bilup.org/PineSounds.js",
@@ -155,7 +166,8 @@
       ],
       "tag": [
         "bilup"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/bilup.svg"
     }
   ]
 }

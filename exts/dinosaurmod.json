@@ -11,7 +11,8 @@
       ],
       "tag": [
         "dinosaurmod"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/dinosaurmod.svg"
     },
     {
       "slug": "https://raw.githubusercontent.com/Dinosaurmod/extensions/refs/heads/main/src/extensions/keys-plus-extension.js",
@@ -24,7 +25,8 @@
       ],
       "tag": [
         "dinosaurmod"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/dinosaurmod.svg"
     },
     {
       "slug": "https://raw.githubusercontent.com/Dinosaurmod/extensions/refs/heads/main/src/extensions/github-api.js",
@@ -37,7 +39,8 @@
       ],
       "tag": [
         "dinosaurmod"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/dinosaurmod.svg"
     },
     {
       "slug": "https://raw.githubusercontent.com/Dinosaurmod/extensions/refs/heads/main/src/extensions/python.js",
@@ -50,7 +53,8 @@
       ],
       "tag": [
         "dinosaurmod"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/dinosaurmod.svg"
     },
     {
       "slug": "https://raw.githubusercontent.com/Dinosaurmod/extensions/refs/heads/main/src/extensions/lua.js",
@@ -63,7 +67,8 @@
       ],
       "tag": [
         "dinosaurmod"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/dinosaurmod.svg"
     },
     {
       "slug": "https://raw.githubusercontent.com/Dinosaurmod/extensions/refs/heads/main/src/extensions/typable-tab-character.js",
@@ -76,7 +81,8 @@
       ],
       "tag": [
         "dinosaurmod"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/dinosaurmod.svg"
     },
     {
       "slug": "https://raw.githubusercontent.com/Dinosaurmod/extensions/refs/heads/main/src/extensions/Useless_Blocks.js",
@@ -89,7 +95,8 @@
       ],
       "tag": [
         "dinosaurmod"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/dinosaurmod.svg"
     },
     {
       "slug": "https://raw.githubusercontent.com/Dinosaurmod/extensions/refs/heads/main/src/extensions/DOGS.js",
@@ -102,7 +109,8 @@
       ],
       "tag": [
         "dinosaurmod"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/dinosaurmod.svg"
     }
   ]
 }

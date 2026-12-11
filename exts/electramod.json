@@ -11,7 +11,8 @@
       ],
       "tag": [
         "electramod"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/electramod.svg"
     },
     {
       "slug": "https://electramod-extensions-gallery.vercel.app/extensions/Aness6040/lazymultilines.js",
@@ -24,7 +25,8 @@
       ],
       "tag": [
         "electramod"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/electramod.svg"
     },
     {
       "slug": "https://electramod-extensions-gallery.vercel.app/extensions/julmik6478/julmik_utilities.js",
@@ -37,7 +39,8 @@
       ],
       "tag": [
         "electramod"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/electramod.svg"
     },
     {
       "slug": "https://electramod-extensions-gallery.vercel.app/extensions/Aness6040/electraapi.js",
@@ -50,7 +53,8 @@
       ],
       "tag": [
         "electramod"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/electramod.svg"
     },
     {
       "slug": "https://electramod-extensions-gallery.vercel.app/extensions/MubiLop/electragpt.js",
@@ -63,7 +67,8 @@
       ],
       "tag": [
         "electramod"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/electramod.svg"
     },
     {
       "slug": "https://electramod-extensions-gallery.vercel.app/extensions/Aness6040/md2html.js",
@@ -76,7 +81,8 @@
       ],
       "tag": [
         "electramod"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/electramod.svg"
     }
   ]
 }

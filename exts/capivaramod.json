@@ -11,7 +11,8 @@
       ],
       "tag": [
         "capivaramod"
-      ]
+      ],
+      "icon": "https://capivaramod.github.io/favicon.ico"
     },
     {
       "slug": "https://capivaramod.github.io/extensions/capivaramod/minecraftskin.js",
@@ -24,7 +25,8 @@
       ],
       "tag": [
         "capivaramod"
-      ]
+      ],
+      "icon": "https://capivaramod.github.io/favicon.ico"
     },
     {
       "slug": "https://capivaramod.github.io/extensions/capivaramod/abreviadornumerico.js",
@@ -37,7 +39,8 @@
       ],
       "tag": [
         "capivaramod"
-      ]
+      ],
+      "icon": "https://capivaramod.github.io/favicon.ico"
     },
     {
       "slug": "https://capivaramod.github.io/extensions/capivaramod/colors.js",
@@ -50,7 +53,8 @@
       ],
       "tag": [
         "capivaramod"
-      ]
+      ],
+      "icon": "https://capivaramod.github.io/favicon.ico"
     },
     {
       "slug": "https://capivaramod.github.io/extensions/capivaramod/vector.js",
@@ -63,7 +67,8 @@
       ],
       "tag": [
         "capivaramod"
-      ]
+      ],
+      "icon": "https://capivaramod.github.io/favicon.ico"
     },
     {
       "slug": "https://capivaramod.github.io/extensions/capivaramod/movimentacaoextra.js",
@@ -76,7 +81,8 @@
       ],
       "tag": [
         "capivaramod"
-      ]
+      ],
+      "icon": "https://capivaramod.github.io/favicon.ico"
     },
     {
       "slug": "https://capivaramod.github.io/extensions/capivaramod/poligonos.js",
@@ -89,7 +95,8 @@
       ],
       "tag": [
         "capivaramod"
-      ]
+      ],
+      "icon": "https://capivaramod.github.io/favicon.ico"
     },
     {
       "slug": "https://capivaramod.github.io/extensions/capivaramod/tempo.js",
@@ -102,7 +109,8 @@
       ],
       "tag": [
         "capivaramod"
-      ]
+      ],
+      "icon": "https://capivaramod.github.io/favicon.ico"
     },
     {
       "slug": "https://capivaramod.github.io/extensions/capivaramod/starwarsapi.js",
@@ -115,7 +123,8 @@
       ],
       "tag": [
         "capivaramod"
-      ]
+      ],
+      "icon": "https://capivaramod.github.io/favicon.ico"
     },
     {
       "slug": "https://capivaramod.github.io/extensions/capivaramod/capturadetela.js",
@@ -128,7 +137,8 @@
       ],
       "tag": [
         "capivaramod"
-      ]
+      ],
+      "icon": "https://capivaramod.github.io/favicon.ico"
     },
     {
       "slug": "https://capivaramod.github.io/extensions/capivaramod/navegador.js",
@@ -141,7 +151,8 @@
       ],
       "tag": [
         "capivaramod"
-      ]
+      ],
+      "icon": "https://capivaramod.github.io/favicon.ico"
     },
     {
       "slug": "https://capivaramod.github.io/extensions/capivaramod/aparenciaextra.js",
@@ -154,7 +165,8 @@
       ],
       "tag": [
         "capivaramod"
-      ]
+      ],
+      "icon": "https://capivaramod.github.io/favicon.ico"
     },
     {
       "slug": "https://capivaramod.github.io/extensions/capivaramod/morsecode.js",
@@ -167,7 +179,8 @@
       ],
       "tag": [
         "capivaramod"
-      ]
+      ],
+      "icon": "https://capivaramod.github.io/favicon.ico"
     },
     {
       "slug": "https://capivaramod.github.io/extensions/capivaramod/textcomparison.js",
@@ -180,7 +193,8 @@
       ],
       "tag": [
         "capivaramod"
-      ]
+      ],
+      "icon": "https://capivaramod.github.io/favicon.ico"
     },
     {
       "slug": "https://capivaramod.github.io/extensions/capivaramod/morsecodesong.js",
@@ -193,7 +207,8 @@
       ],
       "tag": [
         "capivaramod"
-      ]
+      ],
+      "icon": "https://capivaramod.github.io/favicon.ico"
     },
     {
       "slug": "https://capivaramod.github.io/extensions/capivaramod/capivaramodutilities.js",
@@ -206,7 +221,8 @@
       ],
       "tag": [
         "capivaramod"
-      ]
+      ],
+      "icon": "https://capivaramod.github.io/favicon.ico"
     }
   ]
 }

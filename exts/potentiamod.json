@@ -11,7 +11,8 @@
       ],
       "tag": [
         "potentiamod"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/potentiamod.svg"
     },
     {
       "slug": "https://potentiamod.github.io/pot-extensions/GaiaWindWave90/POTConsoles.js",
@@ -24,7 +25,8 @@
       ],
       "tag": [
         "potentiamod"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/potentiamod.svg"
     },
     {
       "slug": "https://potentiamod.github.io/pot-extensions/GaiaWindWave90/POTBrowserStuff.js",
@@ -37,7 +39,8 @@
       ],
       "tag": [
         "potentiamod"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/potentiamod.svg"
     },
     {
       "slug": "https://potentiamod.github.io/pot-extensions/GaiaWindWave90/POTAdBlockDetect.js",
@@ -50,7 +53,8 @@
       ],
       "tag": [
         "potentiamod"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/potentiamod.svg"
     },
     {
       "slug": "https://potentiamod.github.io/pot-extensions/GaiaWindWave90/POTPotentiaModBlocks.js",
@@ -63,7 +67,8 @@
       ],
       "tag": [
         "potentiamod"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/potentiamod.svg"
     },
     {
       "slug": "https://potentiamod.github.io/pot-extensions/GaiaWindWave90/POTPlatformDetector.js",
@@ -76,7 +81,8 @@
       ],
       "tag": [
         "potentiamod"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/potentiamod.svg"
     },
     {
       "slug": "https://potentiamod.github.io/pot-extensions/GaiaWindWave90/SpinachFacts.js",
@@ -89,7 +95,8 @@
       ],
       "tag": [
         "potentiamod"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/potentiamod.svg"
     },
     {
       "slug": "https://potentiamod.github.io/pot-extensions/GaiaWindWave90/POTImageBlocks.js",
@@ -102,7 +109,8 @@
       ],
       "tag": [
         "potentiamod"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/potentiamod.svg"
     },
     {
       "slug": "https://potentiamod.github.io/pot-extensions/GaiaWindWave90/POTProjectPageTW.js",
@@ -115,7 +123,8 @@
       ],
       "tag": [
         "potentiamod"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/potentiamod.svg"
     },
     {
       "slug": "https://potentiamod.github.io/pot-extensions/GaiaWindWave90/POTBlockThemeChanger.js",
@@ -128,7 +137,8 @@
       ],
       "tag": [
         "potentiamod"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/potentiamod.svg"
     },
     {
       "slug": "https://potentiamod.github.io/pot-extensions/GaiaWindWave90/POTGUIThemeChanger.js",
@@ -141,7 +151,8 @@
       ],
       "tag": [
         "potentiamod"
-      ]
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/potentiamod.svg"
     }
   ]
 }
