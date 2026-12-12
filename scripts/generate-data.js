@@ -166,11 +166,11 @@ const emExt = JSON.parse(readFileSync(electraExtensionsPath, "utf-8"));
 const electraLibrary = {
   extensions: emExt
     .map((ext) => ({
-      slug: `https://electramod-extensions-gallery.vercel.app/${ext.url || ext.slug || ext.code}.js`,
+      slug: `https://raw.githubusercontent.com/ElectraMod/ElectraMod-ExtensionsGallery/refs/heads/main/static/${ext.url || ext.slug || ext.code}.js`,
       id: ext.id,
       name: ext.name,
       description: ext.description,
-      image: `https://electramod-extensions-gallery.vercel.app/${ext.thumb || ext.image || ext.banner}`,
+      image: `https://raw.githubusercontent.com/ElectraMod/ElectraMod-ExtensionsGallery/refs/heads/main/static/${ext.thumb || ext.image || ext.banner}`,
 	  by: [
             ...(ext.original || []),
             ...(ext.by || [])
