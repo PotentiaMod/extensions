@@ -230,5 +230,26 @@
           "link": null
         }
       ]
+    },
+	{
+      "slug": "wanjqTts",
+      "id": "wanjqTts",
+      "name": "Text to Speech",
+      "description": "The speech extension built into Scratch doesn't work, so I made one myself!",
+      "nameTranslations": {
+        "zh-cn": "文本朗读拓展",
+        "zh-tw": "文本朗讀拓展"
+      },
+      "descriptionTranslations": {
+        "zh-cn": "Scratch自带的朗读扩展不能用，那我自己手搓一个！",
+        "zh-tw": "Scratch內建的朗讀擴展不能用，那我自己手搓一個！"
+      },
+      "image": "images/wanjqTts.svg",
+      "by": [
+        {
+          "name": "神笑云猫",
+          "link": "https://shenxiaoyunmao.pages.dev"
+        }
+      ]
     }
 ]

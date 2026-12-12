@@ -168,6 +168,20 @@
         "bilup"
       ],
       "icon": "https://potentiamod.github.io/extensions/img/icons/bilup.svg"
+    },
+    {
+      "slug": "https://extensions.bilup.org/wanjqTts.js",
+      "id": "wanjqTts",
+      "name": "Text to Speech",
+      "description": "The speech extension built into Scratch doesn't work, so I made one myself!",
+      "image": "https://extensions.bilup.org/images/wanjqTts.svg",
+      "by": [
+        "神笑云猫"
+      ],
+      "tag": [
+        "bilup"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/bilup.svg"
     }
   ]
 }
