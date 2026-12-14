@@ -455,5 +455,24 @@
           "link": "https://space.bilibili.com/3546570106604381"
         }
       ]
+    },
+	{
+      "slug": "mGameMenu",
+      "id": "mGameMenu",
+      "name": "Game Menu",
+      "description": "Add an in-game settings menu with text, number, color, file, checkbox, slider and button controls, then read their values back.",
+      "nameTranslations": {
+        "zh-cn": "游戏菜单"
+      },
+      "descriptionTranslations": {
+        "zh-cn": "在游戏画面上叠加一个可自定义的设置菜单面板，支持文本框、数字框、颜色选择器、文件选择器、复选框、滑条和按钮，并能把控件的值读回积木中使用；"
+      },
+      "image": "images/mGameMenu.png",
+      "by": [
+        {
+          "name": "mk145mc",
+          "link": "https://space.bilibili.com/3546744692411279?spm_id_from=333.1007.0.0"
+        }
+      ]
     }
 ]

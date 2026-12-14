@@ -321,6 +321,20 @@
         "astraeditor"
       ],
       "icon": "https://potentiamod.github.io/extensions/img/icons/astraeditor.png"
+    },
+    {
+      "slug": "https://editors.astras.top/extensions/mGameMenu.js",
+      "id": "mGameMenu",
+      "name": "Game Menu",
+      "description": "Add an in-game settings menu with text, number, color, file, checkbox, slider and button controls, then read their values back.",
+      "image": "https://editors.astras.top/extensions/images/mGameMenu.png",
+      "by": [
+        "mk145mc"
+      ],
+      "tag": [
+        "astraeditor"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/astraeditor.png"
     }
   ]
 }
