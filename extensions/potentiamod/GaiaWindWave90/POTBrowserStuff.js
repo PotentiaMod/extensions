@@ -1,7 +1,7 @@
 // Name: Browser Stuff
 // ID: POTBrowserStuff
 // Description: Some stuff for the web browser.
-// By: GaiaWindWave90 <https://scratch.mit.edu/users/kinetaV/>
+// By: GaiaWindWave90
 // License: MPL-2.0
 (function (Scratch) {
 	"use strict";

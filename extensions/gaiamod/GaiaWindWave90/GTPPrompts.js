@@ -1,7 +1,7 @@
 // Name: Prompts
 // ID: GPTPrompts
 // Description: Prompts made for Gaia AI. Inspired by the prompts extension found in Snail-IDE.
-// By: GaiaWindWave90 <https://scratch.mit.edu/users/kinetaV/>
+// By: GaiaWindWave90
 // License: MPL-2.0
 class GaiaAIPrompts {
   constructor(runtime) {

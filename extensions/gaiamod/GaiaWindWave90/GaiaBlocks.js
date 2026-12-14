@@ -1,7 +1,7 @@
 // Name: Gaia Utilities
 // ID: gaiaBlocks
 // Description: Wonderful utility blocks!
-// By: GaiaWindWave90 <https://scratch.mit.edu/users/kinetaV/>
+// By: GaiaWindWave90
 // Original: Blocks from others users
 // License: MPL-2.0
 (function(Scratch) {
@@ -91,6 +91,11 @@ blockIconURI: "data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiIHhtbG5zPSJodHR
             blockType: Scratch.BlockType.BOOLEAN,
             text: 'Is a PenguinMod fork?'
           },
+		  {
+            opcode: 'isGaiaMod',
+            blockType: Scratch.BlockType.BOOLEAN,
+            text: 'Is GaiaMod?'
+          },
 		{
           opcode: 'sayName',
           blockType: Scratch.BlockType.REPORTER,
@@ -99,55 +104,6 @@ blockIconURI: "data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiIHhtbG5zPSJodHR
             TEXT: { type: Scratch.ArgumentType.STRING }
           }
         },
-      {
-          opcode: "setAPIKey",
-          text: "set API key: [KEY]",
-          blockType: "command",
-          arguments: {
-          KEY: {
-          type: "string"
-                 }
-              }
-                },
-		{
-                    opcode: "askGemini",
-                    text: "Ask Gemini: [PROMPT]",
-                    blockType: "reporter",
-                    arguments: {
-                        PROMPT: {
-                            type: "string"
-                        }
-                    }
-                },
-		{
-                    opcode: "set_system_prompt",
-                    text: "Set Gemini System Prompt: [PROMPT]",
-                    blockType: "command",
-                    arguments: {
-                        PROMPT: {
-                            type: "string",
-                            defaultValue: "You are a helpful assistant."
-                        }
-                    }
-                },
-                  	{
-                    opcode: "return_api_key",
-                    text: "returnapikey",
-                    blockType: "reporter",
-                    arguments: {}
-                },
-                  	{
-                    opcode: "ai_response",
-                    text: "latestresponce",
-                    blockType: "reporter",
-                    arguments: {}
-                },
-                  {
-                    opcode: "block_clear_memory",
-                    text: "Clear Gemini Memory",
-                    blockType: "command",
-                    arguments: {}
-                },
       {
         opcode: "copyToClipboard",
         text: "Copy to clipboard: [TEXT]",
@@ -392,6 +348,12 @@ blockIconURI: "data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiIHhtbG5zPSJodHR
     ? "true"  : "false";
   return this.ispm  
     }
+	
+	    isGaiaMod() {
+      this.isgm = Scratch.extensions.isGaiaMod
+    ? "true"  : "false";
+  return this.isgm  
+    }
 
 	  sayName({ TEXT }) {
     return TEXT;
@@ -412,7 +374,8 @@ snapshotStage(args, util) {
     enableDebug() {
       vm.enableDebug();
     }
-	
+
+/*	
 async setAPIKey(args) {
             Gemini.Variables.set("apikey", args["KEY"])
         }
@@ -493,6 +456,8 @@ async setAPIKey(args) {
             Gemini.Variables.set("gemini_history", []);
             console.log("Gemini conversation memory cleared");
         }
+*/
+	
 	
     async loadExtension({ TEXT }) {
       if (await vm.securityManager.canLoadExtensionFromProject(TEXT)) {

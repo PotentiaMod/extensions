@@ -1,7 +1,7 @@
 // Name: Image Blocks: Potentia Edition
 // ID: potBlocksByGaia
 // Description: PotentiaMod's modification of the Image Blocks extension. Only works best in PenguinMod.
-// By: GaiaWindWave90 <https://scratch.mit.edu/users/kinetaV/>
+// By: GaiaWindWave90
 // License: MPL-2.0
 /**
  * Based on Image Blocks BY Ashimee, 0znzw, and CST1229

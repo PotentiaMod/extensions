@@ -1,7 +1,7 @@
 // Name: Potentia Consoles
 // ID: POTConsoles
 // Description: Apparently the first-ever original PotentiaMod extension that logs things on consoles.
-// By: GaiaWindWave90 <https://scratch.mit.edu/users/kinetaV/>
+// By: GaiaWindWave90
 // License: MPL-2.0>
 (function (Scratch) {
 	"use strict";

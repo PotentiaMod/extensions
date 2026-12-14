@@ -1,7 +1,7 @@
 // Name: PotentiaMod Stuff
 // ID: POTStuff
 // Description: Something that I will try to do stuff on. Inspired by the AcidMod Test extension.
-// By: GaiaWindWave90 <https://scratch.mit.edu/users/kinetaV/>
+// By: GaiaWindWave90
 // License: MPL-2.0
 (function (Scratch) {
 	"use strict";

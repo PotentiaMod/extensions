@@ -1,7 +1,7 @@
 // Name: Ding Dong Ditch
 // ID: dingDongDitch
 // Description: Something I did for fun.
-// By: GaiaWindWave90 <https://scratch.mit.edu/users/kinetaV/>
+// By: GaiaWindWave90
 // Original: Blocks from others users
 // License: MPL-2.0
 (function(Scratch) {

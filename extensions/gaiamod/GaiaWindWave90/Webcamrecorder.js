@@ -1,7 +1,7 @@
 // Name: Webcam Recorder
 // ID: webcarecorder
 // Description: Records videos straight out of webcam. Origal by -SIPC-.
-// By: GaiaWindWave90 <https://scratch.mit.edu/users/kinetaV/>
+// By: GaiaWindWave90
 // Original: -SIPC-
 // License: MPL-2.0
 (function (Scratch) {

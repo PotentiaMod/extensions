@@ -1,7 +1,7 @@
 // Name: Pony Spawner
 // ID: PonySpawner
 // Description: Allow you to spawn characters from MLP:FIM!
-// By: GaiaWindWave90 <https://scratch.mit.edu/users/kinetaV/>
+// By: GaiaWindWave90
 // License: MPL-2.0
 (function (Scratch) {
 	"use strict";

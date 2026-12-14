@@ -1,7 +1,7 @@
 // Name: Anime Facts
 // ID: POTAnimeFacts
 // Description: Get facts about anime! Modified from the DOGS extension.
-// By: GaiaWindWave90 <https://scratch.mit.edu/users/kinetaV/>
+// By: GaiaWindWave90
 // Original: gabsthecuriouskid
 // License: MPL-2.0
 

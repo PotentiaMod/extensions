@@ -1,7 +1,7 @@
 // Name: Platform Detector
 // ID: POTPlatformDetector
 // Description: Detects whenever the platform was a Scratch mod or not.
-// By: GaiaWindWave90 <https://scratch.mit.edu/users/kinetaV/>
+// By: GaiaWindWave90
 // License: MPL-2.0
 /**
  * Based on the ElectraMod Detector extension

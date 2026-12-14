@@ -1,7 +1,7 @@
 // Name: GUI Theme Changer
 // ID: POTGUIThemeChanger
 // Description: Allow you to change color themes of the GUI.
-// By: GaiaWindWave90 <https://scratch.mit.edu/users/kinetaV/>
+// By: GaiaWindWave90
 // License: MPL-2.0
 
 /* Edited version of Block Theme Changer */

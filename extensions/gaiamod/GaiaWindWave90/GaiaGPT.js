@@ -1,7 +1,7 @@
 // Name: GaiaGPT
 // ID: gaiaGPT
 // Description: A GaiaMod modification of logise1123's Pang AI with more prompts.
-// By: GaiaWindWave90 <https://scratch.mit.edu/users/kinetaV/>
+// By: GaiaWindWave90
 // Original: logise1123
 // License: MPL-2.0
 (function(Scratch) {

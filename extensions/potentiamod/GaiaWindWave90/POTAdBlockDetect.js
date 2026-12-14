@@ -1,7 +1,7 @@
 // Name: AdBlock Detection
 // ID: POTAdBlockDetect
 // Description: A block that detects ad-blocking browser extensions.
-// By: GaiaWindWave90 <https://scratch.mit.edu/users/kinetaV/>
+// By: GaiaWindWave90
 // License: MPL-2.0
 
 /* Edited by Gaiamod Extension Editor */
