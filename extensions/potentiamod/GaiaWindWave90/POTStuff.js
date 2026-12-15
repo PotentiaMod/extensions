@@ -1,13 +1,14 @@
 // Name: PotentiaMod Stuff
 // ID: POTStuff
-// Description: Something that I will try to do stuff on. Inspired by the AcidMod Test extension.
+// Description: Something that I will try to do stuff on. Inspired by the AcidMod Test extension. Some of the blocks comes from PenguinMod.
 // By: GaiaWindWave90
 // License: MPL-2.0
 (function (Scratch) {
 	"use strict";
 	
-	 const vm = Scratch.vm;
+	const vm = Scratch.vm;
   const runtime = vm.runtime
+    const looksCore = runtime.ext_scratch3_looks;
   
   const degrees = Math.PI/180;
  
@@ -230,6 +231,24 @@
 		  extensions: ["colours_looks"],
           arguments: {}
           },
+		  {
+			  opcode: "stopTalking",
+			  blockType: Scratch.BlockType.COMMAND,
+			  text: 'Stop speaking',
+	     	  extensions: ["colours_looks"],
+			},
+		    {
+			  opcode: "previousCostume",
+			  blockType: Scratch.BlockType.COMMAND,
+			  text: 'Previous costume',
+	     	  extensions: ["colours_looks"],
+			},
+			{
+			  opcode: "previousBackdrop",
+			  blockType: Scratch.BlockType.COMMAND,
+			  text: 'Previous backdrop',
+	     	  extensions: ["colours_looks"],
+			},
 		   "---",
           {
           opcode: 'middle',
@@ -238,6 +257,38 @@
           blockType: BlockType.COMMAND,
           disableMonitor: false,
           },
+		  "---",
+			{
+			  opcode: "newLine",
+			  blockType: Scratch.BlockType.REPORTER,
+			  text: 'New line',
+			  disableMonitor: true,
+	     	  extensions: ["colours_operators"],
+			},
+			{
+			  opcode: "readLineInMultilineText",
+			  blockType: Scratch.BlockType.REPORTER,
+			  text: 'Read [TEXT] in [LINE]',
+			  disableMonitor: true,
+			  arguments: {
+                        LINE: {
+                            type: Scratch.ArgumentType.STRING,
+                            defaultValue: '1'
+                        },
+						TEXT: {
+                            type: Scratch.ArgumentType.STRING,
+                            defaultValue: 'apple\nbanana'
+                        }
+                     },
+	     	  extensions: ["colours_operators"],
+			},
+			{
+			  opcode: "tabCharacter",
+			  blockType: Scratch.BlockType.REPORTER,
+			  text: 'Tab character',
+			  disableMonitor: true,
+	     	  extensions: ["colours_operators"],
+			},
 		   "---",
           {
           opcode: 'waitMinutes',
@@ -357,6 +408,28 @@ const msPerDay = 24 * 60 * 60 * 1000;
         return window.location.href;
     }
 	
+	newLine() {
+		return "\n";
+	  }
+	  
+	  tabCharacter() {
+		return "\t";
+	  }
+	  
+	  readLineInMultilineText (args) {
+        const line = (Cast.toNumber(args.LINE) ? Cast.toNumber(args.LINE) : 1) - 1;
+        const text = Cast.toString(args.TEXT);
+        const readline = text.split("\n")[line] || "";
+        return readline;
+    }
+	
+	replaceAll (args) {
+        return Cast.toString(args.text).replaceAll(args.TERM, args.RES);
+    }
+    replaceFirst (args) {
+        return Cast.toString(args.text).replace(args.TERM, args.RES);
+    }
+	
 	showAllsprites (args, util) {
     const targets = Scratch.vm.runtime.targets;
     for (const target of targets) {
@@ -373,6 +446,23 @@ const msPerDay = 24 * 60 * 60 * 1000;
       }
     }
   }
+  
+  previousCostume (args, util) {
+        looksCore._setCostume(
+            util.target, util.target.currentCostume - 1, true
+        );
+    }
+	
+	previousBackdrop() {
+        const stage = looksCore.runtime.getTargetForStage();
+        looksCore._setBackdrop(
+            stage, stage.currentCostume - 1, true
+        );
+    }
+	
+	stopTalking (_, util) {
+        looksCore.say({ MESSAGE: '' }, util);
+    }
   
   middle(args, util) {
         util.target.setXY(0, 0);
