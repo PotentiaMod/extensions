@@ -4,7 +4,7 @@
       "slug": "https://potentiamod.github.io/pot-extensions/GaiaWindWave90/POTStuff.js",
       "id": "POTStuff",
       "name": "PotentiaMod Stuff",
-      "description": "Something that I will try to test on. Inspired by the AcidMod Test extension.",
+      "description": "Something that I will try to do stuff on. Inspired by the AcidMod Test extension. Some of the blocks comes from PenguinMod.",
       "image": "https://potentiamod.github.io/pot-extensions/images/GaiaWindWave90/POTStuff.svg",
       "by": [
         "GaiaWindWave90"
@@ -57,9 +57,24 @@
       "icon": "https://potentiamod.github.io/extensions/img/icons/potentiamod.svg"
     },
     {
+      "slug": "https://potentiamod.github.io/pot-extensions/GaiaWindWave90/POTAnimeFacts.js",
+      "id": "POTAnimeFacts",
+      "name": "Anime Facts",
+      "description": "Get facts about anime! Modified from the DOGS extension.",
+      "image": "https://potentiamod.github.io/pot-extensions/images/GaiaWindWave90/POTAnimeFacts.png",
+      "by": [
+        "gabsthecuriouskid",
+        "GaiaWindWave90"
+      ],
+      "tag": [
+        "potentiamod"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/potentiamod.svg"
+    },
+    {
       "slug": "https://potentiamod.github.io/pot-extensions/GaiaWindWave90/POTPotentiaModBlocks.js",
       "id": "POTPotentiaModBlocks",
-      "name": "PotentiaMod Blocks",
+      "name": "Original PotentiaMod Blocks",
       "description": "Weird new blocks, but it's a Javascript modified port of TurboWarp Blocks.",
       "image": "https://potentiamod.github.io/pot-extensions/images/GaiaWindWave90/POTPotentiaModBlocks.svg",
       "by": [
@@ -71,13 +86,14 @@
       "icon": "https://potentiamod.github.io/extensions/img/icons/potentiamod.svg"
     },
     {
-      "slug": "https://potentiamod.github.io/pot-extensions/GaiaWindWave90/POTPlatformDetector.js",
-      "id": "POTPlatformDetector",
-      "name": "Platform Detector",
-      "description": "Detects whenever the platform was a Scratch mod or not.",
-      "image": "https://potentiamod.github.io/pot-extensions/images/GaiaWindWave90/POTPlatformDetector.svg",
+      "slug": "https://potentiamod.github.io/pot-extensions/GaiaWindWave90/POTProjectPageTW.js",
+      "id": "POTProjectPageTW",
+      "name": "Project Page Edit",
+      "description": "Project Page, but modified to fit with TurboWarp's UI rather than PenguinMod.",
+      "image": "https://potentiamod.github.io/pot-extensions/undefined",
       "by": [
-        "GaiaWindWave90 (Editor)"
+        "jwklong",
+        "GaiaWindWave90"
       ],
       "tag": [
         "potentiamod"
@@ -86,10 +102,10 @@
     },
     {
       "slug": "https://potentiamod.github.io/pot-extensions/GaiaWindWave90/SpinachFacts.js",
-      "id": "ahoySpinach",
+      "id": "POTAhoySpinach",
       "name": "Spinach Facts",
       "description": "An extension about spinach! Based on Gen1x's CATS, MrIncredibleMaker's DOGS and pooiod7's Raccoon Facts extensions.",
-      "image": "https://potentiamod.github.io/pot-extensions/GaiaWindWave90/spinach.png",
+      "image": "https://potentiamod.github.io/pot-extensions/images/GaiaWindWave90/SpinachFacts.png",
       "by": [
         "GaiaWindWave90"
       ],
@@ -104,20 +120,6 @@
       "name": "Image Blocks: Potentia Edition",
       "description": "PotentiaMod's modification of the Image Blocks extension. Only works best in PenguinMod.",
       "image": "https://potentiamod.github.io/pot-extensions/images/GaiaWindWave90/POTImageBlocks.png",
-      "by": [
-        "GaiaWindWave90 (Editor)"
-      ],
-      "tag": [
-        "potentiamod"
-      ],
-      "icon": "https://potentiamod.github.io/extensions/img/icons/potentiamod.svg"
-    },
-    {
-      "slug": "https://potentiamod.github.io/pot-extensions/GaiaWindWave90/POTProjectPageTW.js",
-      "id": "POTProjectPageTW",
-      "name": "Project Page Edit",
-      "description": "Project Page, but modified to fit with TurboWarp's UI rather than PenguinMod.",
-      "image": "https://potentiamod.github.io/pot-extensions/undefined",
       "by": [
         "GaiaWindWave90"
       ],
@@ -144,8 +146,8 @@
       "slug": "https://potentiamod.github.io/pot-extensions/GaiaWindWave90/POTGUIThemeChanger.js",
       "id": "POTGUIThemeChanger",
       "name": "GUI Theme Changer",
-      "description": "Allow you to change colo themes of the GUI.",
-      "image": "https://potentiamod.github.io/pot-extensions/GaiaWindWave90/POTGUIThemeChanger.svg",
+      "description": "Allow you to change color themes of the GUI.",
+      "image": "https://potentiamod.github.io/pot-extensions/images/GaiaWindWave90/POTGUIThemeChanger.svg",
       "by": [
         "GaiaWindWave90"
       ],
