@@ -11,12 +11,12 @@
       "slug": "GaiaWindWave90/POTStuff",
       "id": "POTStuff",
       "name": "PotentiaMod Stuff",
-      "description": "Something that I will try to test on. Inspired by the AcidMod Test extension.",
+      "description": "Something that I will try to do stuff on. Inspired by the AcidMod Test extension. Some of the blocks comes from PenguinMod.",
       "image": "images/GaiaWindWave90/POTStuff.svg",
       "by": [
         {
           "name": "GaiaWindWave90",
-          "link": "https://github.com/gaiawindwave90/"
+          "link": null
         }
       ]
     },
@@ -29,7 +29,7 @@
       "by": [
         {
           "name": "GaiaWindWave90",
-          "link": "https://github.com/gaiawindwave90/"
+          "link": null
         }
       ]
     },
@@ -42,7 +42,7 @@
       "by": [
         {
           "name": "GaiaWindWave90",
-          "link": "https://github.com/gaiawindwave90/"
+          "link": null
         }
       ]
     },
@@ -55,46 +55,70 @@
       "by": [
         {
           "name": "GaiaWindWave90",
-          "link": "https://github.com/gaiawindwave90/"
+          "link": null
+        }
+      ]
+    },
+    {
+      "slug": "GaiaWindWave90/POTAnimeFacts",
+      "id": "POTAnimeFacts",
+      "name": "Anime Facts",
+      "description": "Get facts about anime! Modified from the DOGS extension.",
+      "image": "images/GaiaWindWave90/POTAnimeFacts.png",
+      "by": [
+        {
+          "name": "GaiaWindWave90",
+          "link": null
+        }
+      ],
+      "original": [
+        {
+          "name": "gabsthecuriouskid",
+          "link": null
         }
       ]
     },
     {
       "slug": "GaiaWindWave90/POTPotentiaModBlocks",
       "id": "POTPotentiaModBlocks",
-      "name": "PotentiaMod Blocks",
+      "name": "Original PotentiaMod Blocks",
       "description": "Weird new blocks, but it's a Javascript modified port of TurboWarp Blocks.",
       "image": "images/GaiaWindWave90/POTPotentiaModBlocks.svg",
       "by": [
         {
           "name": "GaiaWindWave90",
-          "link": "https://github.com/gaiawindwave90/"
+          "link": null
         }
       ]
     },
     {
-      "slug": "GaiaWindWave90/POTPlatformDetector",
-      "id": "POTPlatformDetector",
-      "name": "Platform Detector",
-      "description": "Detects whenever the platform was a Scratch mod or not.",
-      "image": "images/GaiaWindWave90/POTPlatformDetector.svg",
+      "slug": "GaiaWindWave90/POTProjectPageTW",
+      "id": "POTProjectPageTW",
+      "name": "Project Page Edit",
+      "description": "Project Page, but modified to fit with TurboWarp's UI rather than PenguinMod.",
       "by": [
         {
-          "name": "GaiaWindWave90 (Editor)",
-          "link": "https://github.com/gaiawindwave90/"
+          "name": "GaiaWindWave90",
+          "link": null
+        }
+      ],
+      "original": [
+        {
+          "name": "jwklong",
+          "link": null
         }
       ]
     },
     {
       "slug": "GaiaWindWave90/SpinachFacts",
-      "id": "ahoySpinach",
+      "id": "POTAhoySpinach",
       "name": "Spinach Facts",
       "description": "An extension about spinach! Based on Gen1x's CATS, MrIncredibleMaker's DOGS and pooiod7's Raccoon Facts extensions.",
-      "image": "GaiaWindWave90/spinach.png",
+      "image": "images/GaiaWindWave90/SpinachFacts.png",
       "by": [
         {
           "name": "GaiaWindWave90",
-          "link": "https://github.com/gaiawindwave90/"
+          "link": null
         }
       ]
     },
@@ -106,20 +130,8 @@
       "image": "images/GaiaWindWave90/POTImageBlocks.png",
       "by": [
         {
-          "name": "GaiaWindWave90 (Editor)",
-          "link": "https://github.com/gaiawindwave90/"
-        }
-      ]
-    },
-	{
-      "slug": "GaiaWindWave90/POTProjectPageTW",
-      "id": "POTProjectPageTW",
-      "name": "Project Page Edit",
-      "description": "Project Page, but modified to fit with TurboWarp's UI rather than PenguinMod.",
-      "by": [
-        {
           "name": "GaiaWindWave90",
-          "link": "https://github.com/gaiawindwave90/"
+          "link": null
         }
       ]
     },
@@ -132,7 +144,7 @@
       "by": [
         {
           "name": "GaiaWindWave90",
-          "link": "https://github.com/gaiawindwave90/"
+          "link": null
         }
       ]
     },
@@ -140,12 +152,12 @@
       "slug": "GaiaWindWave90/POTGUIThemeChanger",
       "id": "POTGUIThemeChanger",
       "name": "GUI Theme Changer",
-      "description": "Allow you to change colo themes of the GUI.",
-      "image": "GaiaWindWave90/POTGUIThemeChanger.svg",
+      "description": "Allow you to change color themes of the GUI.",
+      "image": "images/GaiaWindWave90/POTGUIThemeChanger.svg",
       "by": [
         {
           "name": "GaiaWindWave90",
-          "link": "https://github.com/gaiawindwave90/"
+          "link": null
         }
       ]
     }
