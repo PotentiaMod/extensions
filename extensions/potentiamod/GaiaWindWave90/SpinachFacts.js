@@ -1,5 +1,5 @@
 // Name: Spinach Facts
-// ID: ahoySpinach
+// ID: POTAhoySpinach
 // Description: An extension about spinach! Based on Gen1x's CATS, MrIncredibleMaker's DOGS and pooiod7's Raccoon Facts extensions.
 // By: GaiaWindWave90
 // License: MPL-2.0
@@ -23,7 +23,7 @@ class SpinachExtension {
 		
   getInfo() {
     return {
-      id: 'ahoySpinach',
+      id: 'POTAhoySpinach',
       name: 'SPINACH',
 	  color1: "#009300",
       blocks: [
