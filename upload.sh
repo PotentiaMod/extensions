@@ -1,5 +1,3 @@
-cd C:/Users/cryst/Documents/GitHub/PotentiaMod/extensions
-git switch main
 git init
 git add .
 git commit -m "UPLOAD CODE"
