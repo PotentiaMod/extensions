@@ -97,6 +97,20 @@
         "cattymod"
       ],
       "icon": "https://potentiamod.github.io/extensions/img/icons/cattymod.svg"
+    },
+    {
+      "slug": "https://cattymod.app/extensions/ads.js",
+      "id": "ads",
+      "name": "CattyMod Ads",
+      "description": "Add Mobile Game ads to your Projects!",
+      "image": "https://cattymod.app/extensions/ads.svg",
+      "by": [
+        "Noahscratch493"
+      ],
+      "tag": [
+        "cattymod"
+      ],
+      "icon": "https://potentiamod.github.io/extensions/img/icons/cattymod.svg"
     }
   ]
 }

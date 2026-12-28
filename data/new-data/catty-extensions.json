@@ -67,5 +67,15 @@
     "by": [
       {"name": "Noahscratch493", "link": null}
     ]
+    },
+	{
+      "slug": "ads",
+      "id": "ads",
+      "name": "CattyMod Ads",
+      "description": "Add Mobile Game ads to your Projects!",
+      "image": "ads.svg",
+    "by": [
+      {"name": "Noahscratch493", "link": null}
+    ]
     }
   ]
