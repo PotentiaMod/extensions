@@ -81,7 +81,7 @@ class POTRuntime {
            {
             opcode: "addSprite",
             blockType: Scratch.BlockType.COMMAND,
-            text: 'add sprite from URL [URL]',
+            text: 'Add sprite from URL [URL]',
             arguments: {
               URL: {
                 type: Scratch.ArgumentType.STRING,
@@ -91,35 +91,35 @@ class POTRuntime {
           {
             opcode: "addCostume",
             blockType: Scratch.BlockType.COMMAND,
-            text: 'add costume from URL [URL] named [NAME]',
+            text: 'Add costume from URL [URL] named [NAME]',
             arguments: {
               URL: {
                 type: Scratch.ArgumentType.STRING,
               },
               NAME: {
                 type: Scratch.ArgumentType.STRING,
-                defaultValue: "costume1",
+                defaultValue: "Costume1",
               },
             },
           },
           {
             opcode: "addSound",
             blockType: Scratch.BlockType.COMMAND,
-            text: 'add sound from URL [URL] named [NAME]',
+            text: 'Add sound from URL [URL] named [NAME]',
             arguments: {
               URL: {
                 type: Scratch.ArgumentType.STRING,
               },
               NAME: {
                 type: Scratch.ArgumentType.STRING,
-                defaultValue: "sound1",
+                defaultValue: "Sound1",
               },
             },
           },
          {
             opcode: "renameSprite",
             blockType: Scratch.BlockType.COMMAND,
-            text: 'rename sprite [TARGET] to [NAME]',
+            text: 'Rename sprite [TARGET] to [NAME]',
             arguments: {
               TARGET: {
                 type: Scratch.ArgumentType.STRING,
@@ -134,35 +134,35 @@ class POTRuntime {
           {
             opcode: "renameCostume",
             blockType: Scratch.BlockType.COMMAND,
-            text: 'rename costume [COSTUME] to [NAME]',
+            text: 'Rename costume [COSTUME] to [NAME]',
             arguments: {
               COSTUME: {
                 type: Scratch.ArgumentType.COSTUME,
               },
               NAME: {
                 type: Scratch.ArgumentType.STRING,
-                defaultValue: "costume1",
+                defaultValue: "Costume1",
               },
             },
           },
           {
             opcode: "renameSound",
             blockType: Scratch.BlockType.COMMAND,
-            text: 'rename sound [SOUND] to [NAME]',
+            text: 'Rename sound [SOUND] to [NAME]',
             arguments: {
               SOUND: {
                 type: Scratch.ArgumentType.SOUND,
               },
               NAME: {
                 type: Scratch.ArgumentType.STRING,
-                defaultValue: "sound1",
+                defaultValue: "Sound1",
               },
             },
           },
           {
             opcode: "deleteSprite",
             blockType: Scratch.BlockType.COMMAND,
-            text: 'delete sprite [TARGET]',
+            text: 'Delete sprite [TARGET]',
             arguments: {
               TARGET: {
                 type: Scratch.ArgumentType.STRING,
@@ -173,7 +173,7 @@ class POTRuntime {
           {
             opcode: "deleteCostume",
             blockType: Scratch.BlockType.COMMAND,
-            text: 'delete costume [COSTUME]',
+            text: 'Delete costume [COSTUME]',
             arguments: {
               COSTUME: {
                 type: Scratch.ArgumentType.COSTUME,
@@ -183,7 +183,7 @@ class POTRuntime {
           {
             opcode: "deleteSound",
             blockType: Scratch.BlockType.COMMAND,
-            text: 'delete sound [SOUND]',
+            text: 'Delete sound [SOUND]',
             arguments: {
               SOUND: {
                 type: Scratch.ArgumentType.SOUND,
@@ -193,38 +193,27 @@ class POTRuntime {
           {
             opcode: "getAllSprites",
             blockType: Scratch.BlockType.REPORTER,
-            text: 'all sprites',
+            text: 'All sprites',
           },
           {
             opcode: "getAllCostumes",
             blockType: Scratch.BlockType.REPORTER,
-            text: 'all costumes',
+            text: 'All costumes',
           },
           {
             opcode: "getAllSounds",
             blockType: Scratch.BlockType.REPORTER,
-            text: 'all sounds',
-          },
-		   "---",
-          {
-            opcode: 'restartProject',
-            blockType: Scratch.BlockType.COMMAND,
-            text: 'Restart a project',
-          },
-          {
-            opcode: 'enableDebug',
-            blockType: Scratch.BlockType.COMMAND,
-            text: 'Enable debug mode',
+            text: 'All sounds',
           },
 		   "---",
           {
             opcode: "getFramerate",
-            text: Scratch.translate("framerate limit"),
+            text: 'Framerate limit',
             blockType: Scratch.BlockType.REPORTER,
           },
           {
             opcode: "setFramerate",
-            text: Scratch.translate("set framerate limit to [fps]"),
+            text: 'Set framerate limit to [fps]',
             blockType: Scratch.BlockType.COMMAND,
             arguments: {
               fps: {
@@ -234,6 +223,19 @@ class POTRuntime {
             },
           },
           "---",
+		  {
+            opcode: "getStageSize",
+            text: 'stage [stagesize]',
+            blockType: Scratch.BlockType.REPORTER,
+            arguments: {
+              stagesize: {
+                type: Scratch.ArgumentType.STRING,
+                defaultValue: "width",
+                menu: "stagesize",
+              },
+            },
+          },
+		  
           {
             opcode: 'setStageSize',
             blockType: Scratch.BlockType.COMMAND,
@@ -274,7 +276,7 @@ class POTRuntime {
             opcode: "renderscale",
             blockType: Scratch.BlockType.COMMAND,
             text: Scratch.translate(
-              "set canvas render size to width: [X] height: [Y]"
+              "Set canvas render size to width: [X] height: [Y]"
             ),
             arguments: {
               X: {
@@ -291,7 +293,7 @@ class POTRuntime {
           {
             opcode: 'restartProject',
             blockType: Scratch.BlockType.COMMAND,
-            text: 'Restart a project',
+            text: 'Restart project',
             arguments: {
               TEXT: {
                 type: Scratch.ArgumentType.STRING,
@@ -307,7 +309,7 @@ class POTRuntime {
           "---",
 		  {
          opcode: 'setBackgroundColor',
-         text: 'set stage background color to [COLOR]',
+         text: 'Set stage background color to [COLOR]',
          blockType: Scratch.BlockType.COMMAND,
          arguments: {
          COLOR: {
@@ -320,7 +322,7 @@ class POTRuntime {
          {
             opcode: "reload",
             blockType: Scratch.BlockType.COMMAND,
-            text: Scratch.translate("reload"),
+            text: 'Reload',
             disableMonitor: true,
           },
 		/////lols
@@ -329,7 +331,20 @@ class POTRuntime {
           ENABLED_MENU: {
             acceptReporters: true,
             items: ['on', 'off']
-          }
+          },
+		  stagesize: {
+            acceptReporters: true,
+            items: [
+              {
+                text: "width",
+                value: "width",
+              },
+              {
+                text: "height",
+                value: "height",
+              },
+            ],
+          },
         }
     };
   }
@@ -562,6 +577,15 @@ renameSprite(args, util) {
 
     getSpriteName(args, util) {
       return util.target.sprite.name ?? "";
+    }
+
+   getStageSize({ stagesize }) {
+      if (stagesize === "width") {
+        return Scratch.vm.runtime.stageWidth;
+      } else if (stagesize === "height") {
+        return Scratch.vm.runtime.stageHeight;
+      }
+      return 0;
     }
 
 //...

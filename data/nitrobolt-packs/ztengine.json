@@ -4,10 +4,10 @@
     "tag": "ztengine",
     "source": "https://extensions.02engine.02studio.xyz/",
     "color": "#00BAAD",
-    "icon": "https://potentiamod.github.io/extensions/img/icons/02engine.svg"
+    "icon": "https://editor.02engine.org/favicon.ico"
   },
   "extensions": [
-    {
+        {
       "slug": "extension/kylin",
       "id": "kylin",
       "name": "kylin",
@@ -29,7 +29,7 @@
       "slug": "extension/babylon3d",
       "id": "babylon3d",
       "name": "Babylon3D",
-      "description": "Best scratch 3D engine.Based on babylonjs.",
+      "description": "Build 3D scenes, load models, and control lighting, animation and physics with Babylon.js blocks.",
       "image": "image/babylon3d.png",
       "by": [
         {
@@ -37,7 +37,14 @@
           "link": "https://github.com/DDguan2010"
         }
       ],
-      "docs": false
+      "docs": false,
+      "descriptionTranslations": {
+        "zh-cn": "用积木搭建 3D 场景，加载模型，控制灯光、动画和物理效果。基于 Babylon.js。",
+        "zh-tw": "用積木搭建 3D 場景，載入模型，控制燈光、動畫和物理效果。基於 Babylon.js。",
+        "en": "Build 3D scenes, load models, and control lighting, animation and physics with Babylon.js blocks."
+      },
+      "version": "1.1.0-dev.2",
+      "license": "MIT"
     },
     {
       "slug": "extension/tensorflow",
@@ -117,25 +124,6 @@
       "docs": false
     },
     {
-      "slug": "extension/QwQAI大模型",
-      "id": "QwQAI大模型",
-      "name": "QwQAI大模型",
-      "description": "与通义千问的QwQ大模型及部分其他AI大模型交互。非官方扩展。",
-      "nameTranslations": {},
-      "descriptionTranslations": {},
-      "image": "image/QwQAI大模型.jpg",
-      "by": [
-        {
-          "name": "zekkei",
-          "link": "https://vlink.cc/zekkei"
-        }
-      ],
-      "docs": false,
-      "samples": [
-        "QwQAI大模型"
-      ]
-    },
-    {
       "slug": "extension/小金鱼的屏蔽词",
       "id": "小金鱼的屏蔽词",
       "name": "小金鱼的屏蔽词",
@@ -191,28 +179,6 @@
       ]
     },
     {
-      "slug": "extension/seacloud",
-      "id": "seacloud",
-      "name": "SeaCloud",
-      "description": "Account management tools used for SCOS on 02Engine, simplifying",
-      "nameTranslations": {
-        "zh-cn": "海云",
-        "en": "SeaCloud"
-      },
-      "descriptionTranslations": {
-        "zh-cn": "在02Engine上为SCOS使用的账户管理工具，化繁为简",
-        "en": "Account management tools used for SCOS on 02Engine, simplifying"
-      },
-      "image": "image/seacloud.png",
-      "by": [
-        {
-          "name": "Deep-Sea",
-          "link": "https://www.deep-sea.filegear-sg.me"
-        }
-      ],
-      "docs": true
-    },
-    {
       "slug": "extension/补间 Plus",
       "id": "kmsTween",
       "name": "补间 Plus",
@@ -247,24 +213,10 @@
       ]
     },
     {
-      "slug": "extension/神经网络",
-      "id": "神经网络",
-      "name": "神经网络",
-      "description": "一个简单易上手的神经网络扩展",
-      "image": "image/神经网络.jpg",
-      "by": [
-        {
-          "name": "瓜子",
-          "link": "https://space.bilibili.com/3546667668212509?spm_id_from=333.337.0.0"
-        }
-      ],
-      "docs": true
-    },
-    {
       "slug": "extension/MoistsTechnology",
       "id": "MoistsTechnology",
       "name": "MoistsTechnology",
-      "description": "一个由汐.mec开发的千奇百怪工具箱😈",
+      "description": "一个由汐.mec开发的千奇百怪工具箱",
       "image": "image/MoistsTechnology.png",
       "by": [
         {
@@ -315,20 +267,6 @@
       "docs": false
     },
     {
-      "slug": "extension/B小猫",
-      "id": "B小猫",
-      "name": "B小猫",
-      "description": "通过哔哩哔哩公开接口获取海量信息，喵(=・ω・=)~",
-      "image": "image/B小猫.png",
-      "by": [
-        {
-          "name": "10000why",
-          "link": "https://space.bilibili.com/541080936"
-        }
-      ],
-      "docs": true
-    },
-    {
       "slug": "extension/更好的浏览器扩展",
       "id": "更好的浏览器扩展",
       "name": "更好的浏览器扩展",
@@ -355,23 +293,6 @@
         }
       ],
       "docs": false
-    },
-    {
-      "slug": "extension/快速注册登录",
-      "id": "快速注册登录",
-      "name": "快速注册登录",
-      "description": "一个显示注册登录界面的扩展，可以帮你省下一些制作登陆界面或注册界面的时间（当然前提是你对界面美观不在乎）",
-      "image": "image/快速注册登录.jpg",
-      "by": [
-        {
-          "name": "数字生命3179",
-          "link": "http://3179582.wikidot.com/start"
-        }
-      ],
-      "docs": true,
-      "samples": [
-        "快速注册登录"
-      ]
     },
     {
       "slug": "extension/安卓adb工具",
@@ -418,20 +339,6 @@
         "bezierCurveExample"
       ],
       "version": "2.1.0"
-    },
-    {
-      "slug": "extension/更好的询问框",
-      "id": "更好的询问框",
-      "name": "更好的询问框",
-      "description": "一个更加美观的询问框",
-      "image": "image/更好的询问框.png",
-      "by": [
-        {
-          "name": "瓜子",
-          "link": "https://space.bilibili.com/3546667668212509?spm_id_from=333.337.0.0"
-        }
-      ],
-      "docs": false
     },
     {
       "slug": "extension/wrapper.global",
@@ -946,14 +853,14 @@
       "slug": "extension/feishu",
       "id": "feishu",
       "name": "飞书",
-      "description": "✨更好的WebHook",
+      "description": "更好的WebHook",
       "nameTranslations": {
         "zh-cn": "飞书",
         "en": "FlyBook"
       },
       "descriptionTranslations": {
-        "zh-cn": "✨更好的WebHook",
-        "en": "✨Better WebHook"
+        "zh-cn": "更好的WebHook",
+        "en": "Better WebHook"
       },
       "image": "image/FlyBook.png",
       "by": [
@@ -1009,6 +916,103 @@
         }
       ],
       "docs": false
+    },
+    {
+      "slug": "extension/pythonRunner",
+      "id": "pythonRunner",
+      "name": "Python 运行器",
+      "description": "Run Python code in Scratch using Pyodide. Supports code execution, expression evaluation, and output capture.",
+      "nameTranslations": {
+        "zh-cn": "Python 运行器",
+        "en": "Python Runner"
+      },
+      "descriptionTranslations": {
+        "zh-cn": "在 Scratch 中使用 Pyodide 运行 Python 代码。支持代码执行、表达式求值和输出捕获。",
+        "en": "Run Python code in Scratch using Pyodide. Supports code execution, expression evaluation, and output capture."
+      },
+      "image": "image/pythonRunner.svg",
+      "by": [
+        {
+          "name": "4uYS",
+          "link": "https://github.com/4uYS"
+        }
+      ],
+      "docs": false
+    },
+    {
+      "slug": "extension/yunmo-netease-music",
+      "id": "InkNeteaseCloudMusic",
+      "name": "Yunmo's NetEase Music",
+      "description": "NetEase Cloud Music covers, lyrics, audio and MVs as Scratch blocks. 4 switchable API sources; cover URL algorithm runs fully offline.",
+      "image": "image/yunmo-netease-music.png",
+      "by": [
+        {
+          "name": "Redred",
+          "link": "https://scratch.mit.edu/users/Redred-15/"
+        }
+      ],
+      "docs": true,
+      "samples": [
+        "yunmo-netease-music"
+      ],
+      "nameTranslations": {
+        "zh-cn": "云墨的网易云音乐",
+        "en": "Yunmo's NetEase Music"
+      },
+      "descriptionTranslations": {
+        "zh-cn": "把网易云的专辑封面、歌词、音源、MV 包成积木。支持 4 个可切换的接口源，封面直链算法纯本地计算。",
+        "en": "NetEase Cloud Music covers, lyrics, audio and MVs as Scratch blocks. 4 switchable API sources; cover URL algorithm runs fully offline."
+      },
+      "version": "1.01"
+    },
+    {
+      "slug": "extension/Hello-world-s-Internet",
+      "id": "Hello-world-s-Internet",
+      "name": "Hello-world的互联网",
+      "description": "This is an extension that can be used to determine the current network environment. It uses IP.SB for detection and is fast and efficient.",
+      "image": "image/Hello-world-s-Internet.png",
+      "by": [
+        {
+          "name": "Hello-world",
+          "link": "https://github.com/Lizi-word/Hello-world-s-Internet"
+        }
+      ],
+      "docs": false,
+      "samples": [
+        "Hello-world-s-Internet"
+      ],
+      "version": "1.0.0",
+      "license": "MIT",
+      "descriptionTranslations": {
+        "en": "This is an extension that can be used to determine the current network environment. It uses IP.SB for detection and is fast and efficient."
+      }
+    },
+    {
+      "slug": "extension/ink-render-blur",
+      "id": "inkRenderBlur",
+      "name": "Ink Render Blur",
+      "description": "Blur in 02engine/scratch/turbowarp",
+      "image": "image/ink-render-blur.png",
+      "by": [
+        {
+          "name": "Redred",
+          "link": "https://scratch.mit.edu/users/Redred-15/"
+        }
+      ],
+      "docs": true,
+      "samples": [
+        "ink-render-blur"
+      ],
+      "version": "1.00",
+      "license": "MIT",
+      "nameTranslations": {
+        "zh-cn": "Ink渲染模糊",
+        "en": "Ink Render Blur"
+      },
+      "descriptionTranslations": {
+        "zh-cn": "模糊，兼容 02engine/turbowarp。",
+        "en": "Blur in 02engine/turbowarp."
+      }
     }
   ]
 }
