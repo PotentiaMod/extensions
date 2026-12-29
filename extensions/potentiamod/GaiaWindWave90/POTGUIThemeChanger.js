@@ -14,6 +14,8 @@
 	
 	const isPot = Scratch.extensions.isPotentiaMod;
 	const isPM = Scratch.extensions.isPenguinMod;
+	const isGM = Scratch.extensions.isGaiaMod;
+	const isSM = Scratch.extensions.isSpinachMod;
 	const isMW = Scratch.extensions.isMistWarp;
 
     class POTGUIThemeChanger {
@@ -37,6 +39,12 @@
                         opcode: 'setMWMidnightTheme',
                         blockType: Scratch.BlockType.COMMAND,
 						hideFromPalette: !isMW,
+                        text: 'set GUI theme to midnight'
+                    },
+                    {
+                        opcode: 'setSMMidnightTheme',
+                        blockType: Scratch.BlockType.COMMAND,
+						hideFromPalette: !isSM,
                         text: 'set GUI theme to midnight'
                     },
 					{
@@ -86,6 +94,12 @@
                         blockType: Scratch.BlockType.COMMAND,
 						hideFromPalette: !isPM,
                         text: 'set GUI theme to amoled' //This only works on the version of PenguinMod built from the newer TurboWarp that has accents and GUI colors.
+                    },
+					{
+                        opcode: 'setGMAmoledTheme',
+                        blockType: Scratch.BlockType.COMMAND,
+						hideFromPalette: !isGM,
+                        text: 'set GUI theme to amoled' //This only works on the version of GaiaMod built from the newer TurboWarp that has accents and GUI colors.
                     }
                 ]
             };
@@ -129,6 +143,10 @@
 		setMWMidnightTheme() {
             this._dispatchTheme('midnight');
         }
+
+		setSMMidnightTheme() {
+            this._dispatchTheme('midnight');
+        }
 		
 		setCattyMidnightTheme() {
             this._dispatchTheme('catty-midnight');
@@ -155,6 +173,10 @@
         }
 		
 		setAmoledTheme() {
+            this._dispatchTheme('amoled');
+        }
+
+		setGMAmoledTheme() {
             this._dispatchTheme('amoled');
         }
 

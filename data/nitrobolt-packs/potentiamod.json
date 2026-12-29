@@ -78,6 +78,25 @@
         }
       ]
     },
+   {
+      "slug": "GaiaWindWave90/POTRuntime",
+      "id": "POTRunTime",
+      "name": "Runtime Tools",
+      "description": "Edits how well PotentiaMod's runtime is.",
+      "image": "images/GaiaWindWave90/POTRuntime.svg",
+      "by": [
+        {
+          "name": "GaiaWindWave90",
+          "link": null
+        }
+      ],
+      "original": [
+        {
+          "name": "Some Blocks from GarboMuffin, Lily and PenguinMod",
+          "link": null
+        }
+      ]
+    },
     {
       "slug": "GaiaWindWave90/POTPotentiaModBlocks",
       "id": "POTPotentiaModBlocks",

@@ -31,6 +31,11 @@ class platformDetector {
             blockType: Scratch.BlockType.BOOLEAN,
             text: 'Is NitroBolt?'
           },
+          {
+            opcode: 'isSpinachMod',
+            blockType: Scratch.BlockType.BOOLEAN,
+            text: 'Is SpinachMod?'
+          },
 		  {
             opcode: 'isDash',
             blockType: Scratch.BlockType.BOOLEAN,
@@ -69,6 +74,11 @@ class platformDetector {
       this.isnb = Scratch.extensions.isNitroBolt
     ? "true"  : "false";
   return this.isnb
+    }
+    isSpinachMod() {
+      this.issm = Scratch.extensions.isSpinachMod
+    ? "true"  : "false";
+  return this.issm
     }
     isDash() {
       this.isdash = Scratch.extensions.isDash
