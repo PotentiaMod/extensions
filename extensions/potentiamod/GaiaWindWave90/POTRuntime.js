@@ -332,6 +332,10 @@ class POTRuntime {
             acceptReporters: true,
             items: ['on', 'off']
           },
+		  targets: {
+            acceptReporters: true,
+            items: "_getTargets",
+          },
 		  stagesize: {
             acceptReporters: true,
             items: [
@@ -646,6 +650,59 @@ setBackgroundColor(args) {
                 RGB.length === 8 ? parseInt(RGB.slice(6, 8), 16) / 255 : 1
             )
         }
+    }
+	
+	/* Utility Functions */
+
+    _getSoundIndexByName(soundName, util) {
+      const sounds = util.target.sprite.sounds;
+      for (let i = 0; i < sounds.length; i++) {
+        if (sounds[i].name === soundName) {
+          return i;
+        }
+      }
+      return -1;
+    }
+
+    // PenguinMod
+    _typeIsBitmap(type) {
+      return (
+        type === "image/png" ||
+        type === "image/bmp" ||
+        type === "image/jpg" ||
+        type === "image/jpeg" ||
+        type === "image/jfif" ||
+        type === "image/webp" ||
+        type === "image/gif"
+      );
+    }
+
+    _getTargetFromMenu(targetName, util) {
+      let target = Scratch.vm.runtime.getSpriteTargetByName(targetName);
+      if (targetName === "_myself_") target = util.target.sprite.clones[0];
+      return target;
+    }
+
+    _getTargets() {
+      const spriteNames = [];
+      if (Scratch.vm.editingTarget && !Scratch.vm.editingTarget.isStage) {
+        spriteNames.push({
+          text: "myself",
+          value: "_myself_",
+        });
+      }
+      const targets = Scratch.vm.runtime.targets;
+      for (let index = 1; index < targets.length; index++) {
+        const target = targets[index];
+        if (target.isOriginal) {
+          spriteNames.push(target.getName());
+        }
+      }
+      if (spriteNames.length > 0) {
+        return spriteNames;
+      } else {
+        return [""];
+      }
     }
 }
     Scratch.extensions.register(new POTRuntime(Scratch.vm.runtime));
