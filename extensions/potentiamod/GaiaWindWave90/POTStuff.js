@@ -62,6 +62,10 @@
     Scratch.vm.runtime.startHats("POTStuff_whenScrolled");
   });
   
+    document.addEventListener("message", (event) => {
+    Scratch.vm.runtime.startHats("POTStuff_whenMessagePosted");
+  });
+  
   document.addEventListener("contextmenu", (event) => {
     Scratch.vm.runtime.startHats("POTStuff_whenContextMenuShows");
   });
@@ -120,13 +124,18 @@
 		  color2: "#16008A",
 		  color3: "#7241CC",
 		  blocks: [
-		  
           {
           opcode: 'daysSincePokemonScarletViolet',
           blockType: Scratch.BlockType.REPORTER,
           text: 'Days since Pokémon Scarlet and Violet',
 		  disableMonitor: true,
 		  extensions: ["colours_sensing"],
+           },
+		   {
+           opcode: 'isMobile',
+          blockType: Scratch.BlockType.BOOLEAN,
+          text: 'Mobile?',
+          disableMonitor: true,
            },
 		   {
           opcode: 'projectURL',
@@ -199,6 +208,13 @@
           opcode: "whenUnloading",
           blockType: Scratch.BlockType.EVENT,
           text: 'When unloading',
+          isEdgeActivated: false,
+		  extensions: ["colours_event"],
+          },
+		  {
+          opcode: "whenMessagePosted",
+          blockType: Scratch.BlockType.EVENT,
+          text: 'When something is messaged',
           isEdgeActivated: false,
 		  extensions: ["colours_event"],
           },
@@ -398,6 +414,10 @@ const msPerDay = 24 * 60 * 60 * 1000;
 	
 	openUrl (args) {
         window.open(args.URL, '_blank');
+    }
+	
+	isMobile () {
+        return typeof window !== 'undefined' && 'ontouchstart' in window;
     }
 	
 	executeJavascript (args) {
